@@ -83,8 +83,11 @@ function migrateData() {
     return { ...i };
   });
   const ids = new Set(items.map(i => i.id));
-  const lastSeed = Math.max(0, ...seed.logs.map(l => l.t));
+  const lastSeed = Number(seed.periodEnd) || Math.max(0, ...seed.logs.map(l => l.t)); // akhir periode laporan
   const keep = (state.logs || []).filter(l => l.t > lastSeed && ids.has(l.id) && l.id !== 'h2');
+  if (seed.dropCek) { // pengecekan rutin dihapus dari log; perubahan status tetap disimpan dengan jenis lain
+    for (let k = keep.length - 1; k >= 0; k--) { const l = keep[k]; if (l.j !== 'cek') continue; if (l.from === l.to) keep.splice(k, 1); else l.j = l.to === 'ok' ? 'cm' : l.to === 'mnt' ? 'pm' : 'gangguan'; }
+  }
   // status terbaru alat mengikuti log yang dipertahankan
   keep.slice().sort((a, b) => a.t - b.t).forEach(l => { const it = items.find(i => i.id === l.id); if (it && l.t >= it.t) { it.s = l.to; it.t = l.t; it.by = l.by; } });
   state.items = items;

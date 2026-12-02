@@ -1,7 +1,7 @@
 // Service worker: menyimpan tampilan agar aplikasi cepat terbuka.
 // Data (api) selalu diambil langsung dari server, tidak pernah disimpan di cache.
-const CACHE = 'stamet-ops-v23';
-const SHELL = ['./', 'css/style.css?v=20261202d', 'js/app.js?v=20261202d', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
+const CACHE = 'stamet-ops-v24';
+const SHELL = ['./', 'css/style.css?v=20261202e', 'js/app.js?v=20261202e', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 self.addEventListener('install', e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
 self.addEventListener('fetch', e => {
