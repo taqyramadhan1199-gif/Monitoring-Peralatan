@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="id"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0b4f8a">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Monitoring">
+<title>Operasional Peralatan Stamet Djalaluddin</title>
+<link id="fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css"></head><body>
+<div id="root">
+<header class="band hdr">
+<svg class="motif" aria-hidden="true"><defs><pattern id="kw" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M18 3 33 18 18 33 3 18Z" fill="none" stroke="#fff" stroke-width="1.4"/><path d="M18 11 25 18 18 25 11 18Z" fill="#fff"/><circle cx="0" cy="0" r="2.2" fill="#fff"/><circle cx="36" cy="0" r="2.2" fill="#fff"/><circle cx="0" cy="36" r="2.2" fill="#fff"/><circle cx="36" cy="36" r="2.2" fill="#fff"/></pattern></defs><rect width="100%" height="100%" fill="url(#kw)"/></svg>
+<div class="wrap">
+<div><p class="sub">BMKG · Stasiun Meteorologi Djalaluddin Gorontalo</p><h1>Monitoring Operasional Peralatan</h1><span class="sync" id="sync" style="display:none"><i></i><span></span></span></div>
+<div class="hr"><div class="clock"><b id="clk">--:--:--</b><span id="dte">—</span><br><span id="upd">—</span></div><div class="acct" id="acct"></div></div>
+</div></header>
+<div class="karawo" aria-hidden="true"><svg><defs><pattern id="kw2" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M9 2 16 9 9 16 2 9Z" fill="#fff" opacity=".55"/><path d="M9 6 12 9 9 12 6 9Z" fill="#0b4f8a"/></pattern></defs><rect width="100%" height="100%" fill="url(#kw2)"/></svg></div>
+<nav class="tabs" aria-label="Bagian dashboard"><div class="wrap"><button type="button" data-tab="peralatan" aria-selected="true">Peralatan <span class="bdg" id="b-peralatan"></span></button><button type="button" data-tab="statistik" aria-selected="false">Statistik Kinerja</button><button type="button" data-tab="log" aria-selected="false">Log &amp; Kalender <span class="bdg n" id="b-log"></span></button></div></nav>
+<main class="band"><div class="wrap">
+<section class="panel" id="p-peralatan">
+<div class="hero"><div class="ring"><svg id="ringsvg" viewBox="0 0 120 120"></svg><div class="c"><b id="pct">–</b><span>normal</span></div></div>
+<div class="hmain"><h2 id="headline">Memuat status peralatan…</h2><p class="note-s" id="hsub"></p><div class="kpis" id="kpis"></div></div>
+<div class="hside" id="grps"></div><div class="hduty" id="duty"></div></div>
+<div class="tools" id="filters"></div>
+<div id="board"></div>
+</section>
+<section class="panel" id="p-statistik" hidden>
+<h3>Statistik Kinerja Alat <small id="statsub"></small></h3>
+<section class="stat">
+<div class="stbar"><div class="mnav"><button type="button" class="navb" data-sm="-1" aria-label="Bulan sebelumnya">‹</button><select id="statm" aria-label="Pilih bulan laporan"></select><button type="button" class="navb" data-sm="1" id="smnext" aria-label="Bulan berikutnya">›</button></div>
+<details class="menu"><summary class="btn blue">Unduh / Salin Laporan</summary><div class="mpop"><button class="mi" id="dlrep" type="button"><b>Unduh Laporan (.txt)</b><span>Ringkasan bulanan siap cetak</span></button><button class="mi" id="dlstat" type="button"><b>Unduh Tabel (.csv)</b><span>Dibuka di Excel</span></button><button class="mi" id="copyrep" type="button"><b>Salin Laporan</b><span>Tempel ke WhatsApp atau Word</span></button><button class="mi" id="copystat" type="button"><b>Salin Tabel</b><span>Tempel ke Excel atau Sheets</span></button></div></details></div>
+<div class="shero"><div class="sring"><svg id="statring" viewBox="0 0 120 120"></svg><div class="c"><b id="statpct">–</b><span>Ketersediaan</span></div></div>
+<div class="shead"><h4 id="stath">—</h4><p class="note-s" id="stathint" style="margin:0"></p><div class="stiles" id="stattiles"></div></div></div>
+<div id="statattn"></div>
+<div class="stools"><div class="chipsrow" id="statfil"></div><label class="srt">Urutkan<select id="statsort"><option value="grp">Per Kelompok Alat</option><option value="low">Ketersediaan Terendah</option><option value="az">Nama A–Z</option></select></label></div>
+
+<div class="sgrid" id="statbars"></div>
+<details class="sdet"><summary>Tabel Rincian (Untuk Laporan)</summary><div class="scroll"><table class="num" id="statt"></table></div></details>
+<details class="sdet"><summary>Cara Membaca Statistik</summary><ul class="howto">
+<li><b>Ketersediaan</b> = waktu alat berstatus Normal atau Gangguan ÷ waktu periode. Rusak dan Maintenance dihitung tidak tersedia.</li>
+<li><b>Warna</b>: <i class="dot" style="background:var(--sOk)"></i>hijau = normal, <i class="dot" style="background:var(--sWarn)"></i>kuning = gangguan, <i class="dot" style="background:var(--sDown)"></i>merah = rusak, <i class="dot" style="background:var(--sMnt)"></i>biru = maintenance. Kotak abu-abu = hari yang belum berjalan.</li>
+<li><b>Kotak harian</b> memakai status terburuk pada hari itu (rusak, lalu maintenance, lalu gangguan).</li>
+<li><b>Titik berdenyut</b> = status alat saat ini tidak normal.</li>
+<li><b>Pemulihan rata-rata</b> = lama dari keluar status Normal sampai kembali Normal.</li>
+<li>Semua angka dihitung dari riwayat perubahan status di log, jadi catat setiap gangguan dan pemulihannya.</li></ul></details>
+</section>
+</section>
+<section class="panel" id="p-log" hidden>
+<h3>Log Kejadian &amp; Pemeliharaan <small id="logcount"></small></h3>
+<div class="logwrap"><aside class="cal" aria-label="Kalender"><div class="now"><b id="calclk">--:--:--</b><span id="caldte">—</span></div><div id="calbody"></div></aside>
+<div class="logbox"><div class="tools" style="margin-top:0"><select id="logf" style="max-width:220px" aria-label="Filter alat"></select><select id="jenf" style="max-width:240px" aria-label="Filter jenis kegiatan"></select><button class="btn blue op" id="addlog" type="button">+ Catat Kejadian</button><button class="btn blue op" id="exp" type="button">Unduh Data Log (PDF / Excel / CSV)</button><button class="btn op" id="copycsv" type="button">Salin CSV</button></div><div id="dayf"></div><div id="logt"></div></div></div>
+<details class="op"><summary>Cadangan Data (Ekspor / Impor JSON)</summary><p class="note-s">Salin JSON untuk dipindahkan ke server kantor atau browser lain. Untuk memulihkan, tempel JSON lalu tekan Impor (khusus Admin).</p><textarea id="jsonbox" rows="6" aria-label="Data JSON"></textarea><div class="row" style="margin-top:8px"><button class="btn" id="copyjson" type="button">Salin JSON</button><button class="btn blue adm" id="impjson" type="button">Impor</button></div></details>
+</section>
+</div></main>
+<footer class="band" style="padding-top:0"><div class="wrap" id="foot"></div></footer>
+<dialog id="dlg"><form id="frm" method="dialog"></form></dialog>
+<dialog id="pindlg"><form id="pinfrm" method="dialog"><h4>Masuk</h4><label>Pengguna<select id="who"></select></label><label>PIN<input id="pin" type="password" inputmode="numeric" autocomplete="off"></label><p class="note-s" id="pinmsg">Masuk sebagai teknisi untuk mengubah data. Izin mengubah teknisi on duty diatur oleh Admin.</p><div class="row"><button class="btn" value="x" type="button" id="pinx">Batal</button><button class="btn pri" type="submit">Masuk</button></div></form></dialog>
+<dialog id="lb" class="lb"><img id="lbimg" alt="Foto kondisi alat"><div class="row"><span class="note-s" id="lbcap"></span><button class="btn" type="button" id="lbx">Tutup</button></div></dialog>
+<div class="toast" id="toast"></div>
+</div>
+<script src="js/app.js"></script>
+</body></html>

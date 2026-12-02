@@ -2,54 +2,61 @@
 
 BMKG · Stasiun Meteorologi Djalaluddin Gorontalo
 
-Dashboard untuk memantau status 19 peralatan meteorologi, mencatat log kejadian dan pemeliharaan beserta foto, menghitung ketersediaan alat setiap bulan, dan mengunduh laporan (PDF, Excel, CSV).
+Proyek JavaScript (Node.js) untuk memantau status 19 peralatan meteorologi, mencatat log kejadian dan pemeliharaan beserta foto, menghitung ketersediaan alat setiap bulan, dan mengunduh laporan (PDF, Excel, CSV). Tanpa paket tambahan: cukup Node.js 18 atau lebih baru, tidak perlu `npm install`.
 
-## Isi repository
+## Struktur folder
 
-| File / folder | Fungsi |
-|---|---|
-| `index.html` | Tampilan dashboard |
-| `server.js` | Server Node.js (tanpa paket tambahan) |
-| `api.php` | Server versi PHP, untuk hosting cPanel |
-| `data/seed.json` | Data awal; `state.json` dan `photos/` dibuat otomatis dan **tidak** ikut ke GitHub |
-| `vendor/` | Pustaka pembuat PDF dan Excel (MIT) |
-| `icons/`, `manifest.webmanifest`, `sw.js` | Pemasangan sebagai aplikasi di HP |
-| `Dockerfile` | Untuk hosting yang mengambil kode dari GitHub |
-| `.github/workflows/cek-dashboard.yml` | Uji otomatis di GitHub setiap kali ada push |
-| `PANDUAN-SERVER.md` | Panduan lengkap pemasangan server, hak akses, backup |
-| `PANDUAN-APLIKASI-HP.md` | Panduan memasang di iPhone dan Android |
+```
+monitoring-stamet/
+├── server.js              ← server Node.js: API, login, izin, penyimpanan data & foto
+├── package.json           ← perintah npm start / npm run dev / npm test
+├── public/                ← semua file tampilan yang dikirim ke browser
+│   ├── index.html         ← kerangka halaman
+│   ├── css/style.css      ← tampilan (warna BMKG, motif karawo)
+│   ├── js/app.js          ← logika dashboard
+│   ├── sw.js, manifest.webmanifest, icons/   ← aplikasi di HP
+│   └── vendor/            ← jsPDF, jsPDF-AutoTable, ExcelJS (lisensi MIT)
+├── data/
+│   └── seed.json          ← data awal (state.json & photos/ dibuat otomatis, tidak ikut ke GitHub)
+├── test/smoke.test.js     ← uji otomatis
+├── .github/workflows/     ← GitHub menjalankan uji setiap kali ada push
+├── Dockerfile             ← untuk hosting yang mengambil kode dari GitHub
+├── online-mac.command     ← jalankan + buat link publik (Cloudflare) di Mac
+└── jalankan-windows.bat   ← jalankan di Windows
+```
 
-## Menjalankan di komputer
+Hanya isi folder `public/` dan API yang bisa dibuka dari browser; `data/`, `server.js`, dan file lain tidak pernah disajikan.
 
-Butuh Node.js 18 atau lebih baru.
+## Menjalankan
 
 ```bash
-node server.js
+npm start          # atau: node server.js
 ```
 
 Buka `http://localhost:3000`. PIN awal: Admin `1234`, teknisi `0000`. Segera ganti lewat **Kelola Akses**.
 
-## Yang dijalankan GitHub
+| Perintah | Fungsi |
+|---|---|
+| `npm start` | Menjalankan server |
+| `npm run dev` | Menjalankan server dan memuat ulang otomatis saat `server.js` diubah |
+| `npm test` | Uji otomatis (memakai folder data sementara, data asli tidak tersentuh) |
 
-GitHub menyimpan kode dan menjalankan **uji otomatis** (tab **Actions**) setiap kali ada push: memastikan server bisa menyala, API menjawab, folder data tertutup dari luar, dan penyimpanan menolak pengguna yang belum masuk.
+Pengaturan lewat environment variable: `PORT` (bawaan 3000), `HOST` (bawaan 0.0.0.0), `DATA_DIR` (bawaan `./data`).
 
-GitHub sendiri tidak menjalankan server 24 jam. GitHub Pages hanya bisa menampilkan file statis, sedangkan dashboard ini butuh server untuk login, data, dan foto. Agar bisa dibuka terus, hubungkan repository ini ke hosting yang mengambil kode dari GitHub:
+## Mengubah tampilan
 
-### Railway (otomatis deploy setiap push)
-1. Buka railway.com, login dengan GitHub.
-2. **New Project → Deploy from GitHub repo**, pilih repository ini.
-3. Tambahkan **Volume** dengan mount path `/data` (wajib, supaya data tidak hilang).
-4. **Settings → Networking → Generate Domain**.
-5. Setiap `git push` berikutnya akan otomatis memperbarui dashboard.
+- Warna dan tata letak: `public/css/style.css`
+- Perilaku dan teks: `public/js/app.js`
+- Setelah mengubah file di `public/`, naikkan angka `CACHE` di `public/sw.js` (mis. `stamet-ops-v8` → `v9`) agar HP yang memasang aplikasi ikut memperbarui tampilan.
 
-`server.js` otomatis memakai lokasi Volume Railway. Hosting lain yang memakai `Dockerfile` perlu disk tetap yang dipasang ke folder data, lalu atur `DATA_DIR` ke folder tersebut.
+## GitHub dan hosting
 
-## Mengirim perubahan
+GitHub menyimpan kode dan menjalankan `npm test` setiap kali ada push (lihat tab **Actions**). GitHub Pages **tidak bisa** menjalankan dashboard ini karena butuh server; jangan aktifkan Pages.
 
-```bash
-git add .
-git commit -m "Keterangan perubahan"
-git push
-```
+Agar online 24 jam, hubungkan repository ke Railway: **New Project → Deploy from GitHub repo**, tambahkan **Volume** dengan mount path `/data`, lalu **Generate Domain**. Setiap `git push` otomatis memperbarui dashboard.
 
-Jangan pernah mengunggah `data/state.json` atau `data/photos/` (sudah dicegah oleh `.gitignore`), karena berisi data log, PIN, dan foto.
+## Backup
+
+Salin seluruh folder `data` (berisi `state.json` dan `photos/`), atau dari dashboard: **Log & Kalender → Cadangan Data → Salin JSON**.
+
+Jangan mengunggah `data/state.json` atau `data/photos/` ke GitHub (sudah dicegah `.gitignore`), karena berisi data log, PIN, dan foto.

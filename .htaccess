@@ -1,0 +1,2 @@
+# Tipe file untuk aplikasi HP (PWA) di Apache
+AddType application/manifest+json .webmanifest

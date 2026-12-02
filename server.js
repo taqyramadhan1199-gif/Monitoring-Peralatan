@@ -18,7 +18,7 @@ const HOST = process.env.HOST || '0.0.0.0';
 const DATA_DIR = path.resolve(process.env.DATA_DIR || process.env.RAILWAY_VOLUME_MOUNT_PATH || path.join(__dirname, 'data'));
 const STATE_FILE = path.join(DATA_DIR, 'state.json');
 const SEED_FILE = fs.existsSync(path.join(DATA_DIR, 'seed.json')) ? path.join(DATA_DIR, 'seed.json') : path.join(__dirname, 'data', 'seed.json');
-const INDEX_FILE = path.join(__dirname, 'index.html');
+const PUBLIC_DIR = path.join(__dirname, 'public'); // semua file tampilan (HTML, CSS, JS, ikon)
 const PHOTO_DIR = path.join(DATA_DIR, 'photos');
 const PHOTO_ID = /^[a-f0-9]{24}$/;
 const MAKS_FOTO_LOG = 4;
@@ -295,26 +295,32 @@ async function handleApi(req, res, action) {
   return send(res, 404, { error: 'Aksi tidak dikenal' });
 }
 
+// ---------- File tampilan (folder public) ----------
+const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.png': 'image/png', '.webmanifest': 'application/manifest+json', '.json': 'application/json', '.svg': 'image/svg+xml', '.ico': 'image/x-icon', '.txt': 'text/plain; charset=utf-8' };
+function serveStatic(req, res, p) {
+  if (req.method !== 'GET' && req.method !== 'HEAD') return false;
+  let rel;
+  try { rel = decodeURIComponent(p); } catch { return false; }
+  if (rel === '/' || rel === '') rel = '/index.html';
+  if (rel === '/apple-touch-icon.png') rel = '/icons/apple-touch-icon.png';
+  if (rel === '/favicon.ico') rel = '/icons/icon-192.png';
+  const f = path.normalize(path.join(PUBLIC_DIR, rel));
+  if (!f.startsWith(PUBLIC_DIR + path.sep)) return false; // cegah akses ke luar folder public
+  const ext = path.extname(f).toLowerCase();
+  if (!MIME[ext] || !fs.existsSync(f) || !fs.statSync(f).isFile()) return false;
+  const noCache = ext === '.html' || rel === '/sw.js';
+  res.writeHead(200, { 'Content-Type': MIME[ext], 'Cache-Control': noCache ? 'no-cache' : 'public, max-age=86400', 'X-Content-Type-Options': 'nosniff', ...(ext === '.html' ? { 'X-Frame-Options': 'SAMEORIGIN' } : {}) });
+  if (req.method === 'HEAD') { res.end(); return true; }
+  fs.createReadStream(f).pipe(res);
+  return true;
+}
+
 const server = http.createServer(async (req, res) => {
   try {
     const url = new URL(req.url, 'http://x');
     const p = url.pathname;
     if (p === '/api.php' || p === '/api') return await handleApi(req, res, url.searchParams.get('action') || 'state');
-    const VENDOR = { '/vendor/exceljs.min.js': 1, '/vendor/jspdf.umd.min.js': 1, '/vendor/jspdf.plugin.autotable.min.js': 1 };
-    if (VENDOR[p] && req.method === 'GET') {
-      res.writeHead(200, { 'Content-Type': 'text/javascript; charset=utf-8', 'Cache-Control': 'public, max-age=604800', 'X-Content-Type-Options': 'nosniff' });
-      return fs.createReadStream(path.join(__dirname, p)).pipe(res);
-    }
-    const STATIC = { '/manifest.webmanifest': 'application/manifest+json', '/sw.js': 'text/javascript; charset=utf-8', '/icons/icon-192.png': 'image/png', '/icons/icon-512.png': 'image/png', '/icons/maskable-512.png': 'image/png', '/icons/apple-touch-icon.png': 'image/png', '/apple-touch-icon.png': 'image/png', '/favicon.ico': 'image/png' };
-    if (STATIC[p] && req.method === 'GET') {
-      const f = p === '/apple-touch-icon.png' ? '/icons/apple-touch-icon.png' : p === '/favicon.ico' ? '/icons/icon-192.png' : p;
-      res.writeHead(200, { 'Content-Type': STATIC[p], 'Cache-Control': p === '/sw.js' ? 'no-cache' : 'public, max-age=86400', 'X-Content-Type-Options': 'nosniff' });
-      return fs.createReadStream(path.join(__dirname, f)).pipe(res);
-    }
-    if ((p === '/' || p === '/index.html') && req.method === 'GET') {
-      res.writeHead(200, { 'Content-Type': 'text/html; charset=utf-8', 'Cache-Control': 'no-cache', 'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'SAMEORIGIN' });
-      return fs.createReadStream(INDEX_FILE).pipe(res);
-    }
+    if (serveStatic(req, res, p)) return;
     res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
     res.end('Tidak ditemukan'); // folder data dan file lain tidak pernah disajikan
   } catch (e) {
