@@ -164,7 +164,7 @@ function renderDuty(){const T=S.techs||[],D=(S.duty||[]).filter(n=>T.includes(n)
  $('#duty').innerHTML=`<div class="dutyrow"><span class="lbl">Teknisi on duty</span>${can?T.map(n=>`<button type="button" class="chip" data-duty="${esc(n)}" aria-pressed="${D.includes(n)}">${esc(n)}</button>`).join(''):tags}${me&&!can?'<span class="note-s">Anda tidak punya izin mengubah teknisi on duty</span>':''}${by}</div>`}
 const ymd=t=>toInp(t).slice(0,10);
 const jn=l=>JN[l.j]||JN.cek;
-const JK=['gangguan','kal','pm','cm']; // jenis yang bisa dipilih (pengecekan rutin tidak dicatat)
+const JK=['cek','gangguan','kal','pm','cm']; // jenis kegiatan yang bisa dipilih
 const fD=t=>{const d=toInp(t);return `${+d.slice(8,10)} ${BLS[+d.slice(5,7)-1]} ${d.slice(0,4)}`};
 // ---- Titik & sensor (AWOS Kat III: Met Garden / RWY 09 / RWY 27) ----
 const KD={B:['Baik','var(--ok)'],R:['Rusak ringan','var(--warn)'],RB:['Rusak berat','var(--down)']},KW={B:0,R:1,RB:2};
@@ -241,7 +241,7 @@ function renderStats(){
  else html=vis.slice().sort(statSort==='low'?(a,b)=>a.av-b.av||a.nr-b.nr:(a,b)=>a.i.n.localeCompare(b.i.n,'id')).map(cardH).join('');
  $('#statbars').innerHTML=html||'<div class="empty" style="grid-column:1/-1">Tidak ada alat pada filter ini.</div>';
  const hc=(k,v)=>v?`<td class="n hk" style="--k:${SK[k][1]};${SK[k][2]?'--kt:'+SK[k][2]:''}">${jam(v)}</td>`:'<td class="n">0</td>';
- $('#statt').innerHTML=`<thead><tr><th>Alat</th><th class="n">Ketersediaan</th><th class="n">Normal</th><th class="n">Gangguan (Jam)</th><th class="n">Rusak (Jam)</th><th class="n">Maintenance (Jam)</th><th class="n">Kejadian Gangguan</th><th class="n">Kalibrasi</th><th class="n">PM</th><th class="n">CM</th><th class="n">Pemulihan Rata-Rata</th></tr></thead><tbody>${rows.map(x=>`<tr><td><span class="dot" style="background:${SK[x.i.s][1]}"></span>${esc(x.i.n)}</td><td class="n" style="color:${aCol(x.av)};font-weight:700">${pct(x.av)}</td><td class="n">${pct(x.nr)}</td>${hc('warn',x.d.warn)}${hc('down',x.d.down)}${hc('mnt',x.d.mnt)}<td class="n">${x.jc.gangguan}</td><td class="n">${x.jc.kal}</td><td class="n">${x.jc.pm}</td><td class="n">${x.jc.cm}</td><td class="n">${x.mttr==null?'–':jam(x.mttr)+' jam'}</td></tr>`).join('')}</tbody>`;
+ $('#statt').innerHTML=`<thead><tr><th>Alat</th><th class="n">Ketersediaan</th><th class="n">Normal</th><th class="n">Gangguan (Jam)</th><th class="n">Rusak (Jam)</th><th class="n">Maintenance (Jam)</th><th class="n">Kejadian Gangguan</th><th class="n">Pengecekan</th><th class="n">Kalibrasi</th><th class="n">PM</th><th class="n">CM</th><th class="n">Pemulihan Rata-Rata</th></tr></thead><tbody>${rows.map(x=>`<tr><td><span class="dot" style="background:${SK[x.i.s][1]}"></span>${esc(x.i.n)}</td><td class="n" style="color:${aCol(x.av)};font-weight:700">${pct(x.av)}</td><td class="n">${pct(x.nr)}</td>${hc('warn',x.d.warn)}${hc('down',x.d.down)}${hc('mnt',x.d.mnt)}<td class="n">${x.jc.gangguan}</td><td class="n">${x.jc.cek}</td><td class="n">${x.jc.kal}</td><td class="n">${x.jc.pm}</td><td class="n">${x.jc.cm}</td><td class="n">${x.mttr==null?'–':jam(x.mttr)+' jam'}</td></tr>`).join('')}</tbody>`;
 }
 function openStatDetail(id){const x=(statRows||[]).find(v=>v.i.id===id);if(!x)return;const r=statR,k=SK[x.i.s],f=$('#frm');f.dataset.mode='view';
  const n=Math.round((r.E-r.s)/864e5),lab=[];for(let d=1;d<=n;d++)if(d===1||d%5===0)lab.push(`<span style="grid-column:${d}">${d}</span>`);
@@ -257,14 +257,14 @@ function reportText(){
  const {r,rows}=computeStats(),avg=f=>rows.reduce((a,x)=>a+f(x),0)/rows.length,sum=f=>rows.reduce((a,x)=>a+f(x),0);
  const L=['LAPORAN KINERJA PERALATAN METEOROLOGI','Stasiun Meteorologi Djalaluddin Gorontalo','Periode: '+perLabel(r),'',
  'Ketersediaan operasional rata-rata: '+pct(avg(x=>x.av)),'Rata-rata waktu Normal: '+pct(avg(x=>x.nr)),
- `Kejadian gangguan: ${sum(x=>x.jc.gangguan)} | Kalibrasi: ${sum(x=>x.jc.kal)} | Preventive Maintenance: ${sum(x=>x.jc.pm)} | Corrective Maintenance: ${sum(x=>x.jc.cm)}`,''];
+ `Kejadian gangguan: ${sum(x=>x.jc.gangguan)} | Pengecekan: ${sum(x=>x.jc.cek)} | Kalibrasi: ${sum(x=>x.jc.kal)} | Preventive Maintenance: ${sum(x=>x.jc.pm)} | Corrective Maintenance: ${sum(x=>x.jc.cm)}`,''];
  let no=1;Object.keys(GR).forEach(g=>{L.push(GR[g][0].toUpperCase());rows.filter(x=>x.i.g===g).forEach(x=>L.push(`${no++}. ${x.i.n} — ketersediaan ${pct(x.av)}, normal ${pct(x.nr)}; gangguan ${jam(x.d.warn)} jam, rusak ${jam(x.d.down)} jam, pemeliharaan ${jam(x.d.mnt)} jam; kejadian gangguan ${x.jc.gangguan}, kalibrasi ${x.jc.kal}, PM ${x.jc.pm}, CM ${x.jc.cm}`+(x.mttr==null?'':`; pemulihan rata-rata ${jam(x.mttr)} jam`)));L.push('')});
  const notes=S.logs.filter(l=>l.t>=r.s&&l.t<r.e&&(l.j==='gangguan'||l.j==='cm')).sort((a,b)=>a.t-b.t);
  if(notes.length){L.push('CATATAN GANGGUAN & PERBAIKAN');notes.forEach(l=>L.push(`- ${fT(l.t)} | ${lName(l)} | ${jn(l)[0]}: ${l.note} (${l.by})`));L.push('')}
  L.push('Disusun: '+fDay(ymd(Date.now()))+(S.duty&&S.duty.length?' | Teknisi on duty: '+S.duty.join(', '):''));
  return L.join('\n');
 }
-function statCSV(){const {rows}=computeStats();return [['Alat','Kelompok','Ketersediaan (%)','Normal (%)','Gangguan (jam)','Rusak (jam)','Pemeliharaan (jam)','Kejadian gangguan','Kalibrasi','PM','CM','Pemulihan rata-rata (jam)']].concat(rows.map(x=>[x.i.n,GR[x.i.g][0],(x.av*100).toFixed(1),(x.nr*100).toFixed(1),(x.d.warn/36e5).toFixed(1),(x.d.down/36e5).toFixed(1),(x.d.mnt/36e5).toFixed(1),x.jc.gangguan,x.jc.kal,x.jc.pm,x.jc.cm,x.mttr==null?'':(x.mttr/36e5).toFixed(1)])).map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\n')}
+function statCSV(){const {rows}=computeStats();return [['Alat','Kelompok','Ketersediaan (%)','Normal (%)','Gangguan (jam)','Rusak (jam)','Pemeliharaan (jam)','Kejadian gangguan','Pengecekan','Kalibrasi','PM','CM','Pemulihan rata-rata (jam)']].concat(rows.map(x=>[x.i.n,GR[x.i.g][0],(x.av*100).toFixed(1),(x.nr*100).toFixed(1),(x.d.warn/36e5).toFixed(1),(x.d.down/36e5).toFixed(1),(x.d.mnt/36e5).toFixed(1),x.jc.gangguan,x.jc.cek,x.jc.kal,x.jc.pm,x.jc.cm,x.mttr==null?'':(x.mttr/36e5).toFixed(1)])).map(r=>r.map(v=>'"'+String(v).replace(/"/g,'""')+'"').join(',')).join('\n')}
 function renderCal(){
  const td=ymd(Date.now()),first=new Date(Date.UTC(calY,calM,1)).getUTCDay(),n=new Date(Date.UTC(calY,calM+1,0)).getUTCDate(),map={};
  S.logs.forEach(l=>{const k=ymd(l.t);(map[k]=map[k]||new Set()).add(JN[l.j]?l.j:'cek')});
@@ -362,7 +362,7 @@ function openLogDel(l){const f=$('#frm');f.dataset.mode='logdel';f.dataset.lid=l
  $('#dlg').showModal()}
 function openLog(){
  $('#frm').dataset.mode='log';
- $('#frm').innerHTML=`<h4>Catat Kejadian / Pemeliharaan</h4><label>Alat<select name="id">${LI().map(i=>`<option value="${i.id}"${logF===i.id?' selected':''}>${esc(i.n)}</option>`).join('')}</select></label><div id="ptbox">${ptSel(logF!=='all'?logF:LI()[0].id,'')}</div><div class="jp">${jSel(JK.includes(jenF)?jenF:'cm')}${byPick(defPick())}</div><label>Keterangan<textarea name="note" required placeholder="Mis. kalibrasi, penggantian sensor, pemadaman listrik…"></textarea></label><label>Waktu (WITA)<input name="t" type="datetime-local" value="${dayF?dayF+toInp(Date.now()).slice(10):toInp(Date.now())}"></label>${phField()}<div class="row"><button class="btn" type="button" data-close>Batal</button><button class="btn pri" type="submit">Simpan</button></div>`;
+ $('#frm').innerHTML=`<h4>Catat Kejadian / Pemeliharaan</h4><label>Alat<select name="id">${LI().map(i=>`<option value="${i.id}"${logF===i.id?' selected':''}>${esc(i.n)}</option>`).join('')}</select></label><div id="ptbox">${ptSel(logF!=='all'?logF:LI()[0].id,'')}</div><div class="jp">${jSel(JK.includes(jenF)?jenF:'cek')}${byPick(defPick())}</div><label>Keterangan<textarea name="note" required placeholder="Mis. kalibrasi, penggantian sensor, pemadaman listrik…"></textarea></label><label>Waktu (WITA)<input name="t" type="datetime-local" value="${dayF?dayF+toInp(Date.now()).slice(10):toInp(Date.now())}"></label>${phField()}<div class="row"><button class="btn" type="button" data-close>Batal</button><button class="btn pri" type="submit">Simpan</button></div>`;
  phCur=[];phBusy=0;renderPh();$('#dlg').showModal();
 }
 $('#frm').addEventListener('click',e=>{if(e.target.closest('[data-close]')){if(!expBusy)$('#dlg').close();return}const x=e.target.closest('[data-phx]');if(x){phCur.splice(+x.dataset.phx,1);renderPh()}});

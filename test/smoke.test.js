@@ -36,7 +36,7 @@ async function migrationTest() {
     for (let i = 0; i < 50; i++) { try { await fetch(B2 + '/'); break; } catch { await new Promise(r => setTimeout(r, 100)); } }
     const st = (await (await fetch(B2 + '/api.php?action=state')).json()).state;
     check(st.items.length === 30 && st.items.find(i => i.id === 'h2').full === 7, 'pembaruan data lama: 30 alat, data tabung gas tetap');
-    check(st.logs.some(l => l.lid === 'desember01') && st.logs.length === 24, 'log setelah periode laporan tetap disimpan, pengecekan rutin dibuang');
+    check(st.logs.some(l => l.lid === 'desember01') && st.logs.length === 25 && st.logs.some(l => l.lid === 'desembercek'), 'log setelah periode laporan tetap disimpan');
     const r = await fetch(B2 + '/api.php?action=login', { method: 'POST', headers: { 'Content-Type': 'application/json', 'X-Requested-With': 'stamet' }, body: JSON.stringify({ user: 'Admin', pin: '5678' }) });
     check(r.status === 200, 'PIN lama tetap berlaku setelah pembaruan');
     check(fs.readdirSync(dir).some(f => f.startsWith('state.sebelum-dataVer')), 'cadangan data lama dibuat');
