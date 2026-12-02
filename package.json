@@ -1,0 +1,14 @@
+{
+  "name": "monitoring-peralatan-stamet-djalaluddin",
+  "version": "1.0.0",
+  "description": "Dashboard monitoring operasional peralatan Stasiun Meteorologi Djalaluddin Gorontalo",
+  "main": "server.js",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --check server.js"
+  }
+}

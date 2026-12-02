@@ -1,0 +1,273 @@
+{
+ "rev": 7,
+ "updated": 1795404494409,
+ "sample": false,
+ "items": [
+  {
+   "id": "awos",
+   "g": "utama",
+   "n": "AWOS",
+   "d": "Observasi otomatis landasan pacu",
+   "s": "ok",
+   "note": "Data terkirim normal",
+   "t": 1795392000000,
+   "by": "Taqy"
+  },
+  {
+   "id": "awss",
+   "g": "utama",
+   "n": "AWS Strengthening",
+   "d": "AWS penguatan jaringan pengamatan",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Taqy"
+  },
+  {
+   "id": "radar",
+   "g": "utama",
+   "n": "Radar Cuaca EEC",
+   "d": "Radar cuaca",
+   "s": "mnt",
+   "note": "Pemeliharaan rutin, produk radar dihentikan sementara",
+   "t": 1795388400000,
+   "by": "Mughni"
+  },
+  {
+   "id": "awsd",
+   "g": "utama",
+   "n": "AWS Digital",
+   "d": "Stasiun cuaca otomatis",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Taqy"
+  },
+  {
+   "id": "dbdr",
+   "g": "utama",
+   "n": "Display Bandara",
+   "d": "Tampilan informasi cuaca di bandara",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Mughni"
+  },
+  {
+   "id": "dplb",
+   "g": "utama",
+   "n": "Display Pelabuhan",
+   "d": "Tampilan informasi cuaca maritim",
+   "s": "warn",
+   "note": "Koneksi data terputus-putus",
+   "t": 1795384800000,
+   "by": "Mughni"
+  },
+  {
+   "id": "tbb",
+   "g": "konv",
+   "n": "Termometer Bola Basah",
+   "d": "Sangkar meteorologi",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Taqy"
+  },
+  {
+   "id": "tbk",
+   "g": "konv",
+   "n": "Termometer Bola Kering",
+   "d": "Sangkar meteorologi",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Mughni"
+  },
+  {
+   "id": "tmax",
+   "g": "konv",
+   "n": "Termometer Maksimum",
+   "d": "Sangkar meteorologi",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Arinta"
+  },
+  {
+   "id": "tmin",
+   "g": "konv",
+   "n": "Termometer Minimum",
+   "d": "Sangkar meteorologi",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Ragil"
+  },
+  {
+   "id": "baro",
+   "g": "konv",
+   "n": "Barometer Digital",
+   "d": "Tekanan udara",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Taqy"
+  },
+  {
+   "id": "hell",
+   "g": "konv",
+   "n": "Penakar Hujan Hellman",
+   "d": "Penakar hujan pias",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Mughni"
+  },
+  {
+   "id": "obs",
+   "g": "konv",
+   "n": "Penakar Hujan OBS",
+   "d": "Penakar hujan observasi",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Arinta"
+  },
+  {
+   "id": "cs",
+   "g": "konv",
+   "n": "Campbell Stokes",
+   "d": "Lama penyinaran matahari",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Ragil"
+  },
+  {
+   "id": "arws",
+   "g": "konv",
+   "n": "ARWS",
+   "d": "Penakar hujan & angin otomatis",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Taqy"
+  },
+  {
+   "id": "hvas",
+   "g": "konv",
+   "n": "HVAS",
+   "d": "High Volume Air Sampler",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Mughni"
+  },
+  {
+   "id": "panci",
+   "g": "konv",
+   "n": "Panci Penguapan",
+   "d": "Evaporasi",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Arinta"
+  },
+  {
+   "id": "theo",
+   "g": "konv",
+   "n": "Theodolite",
+   "d": "Pengamatan pilot balon",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Ragil"
+  },
+  {
+   "id": "h2",
+   "g": "dukung",
+   "n": "Tabung Gas Hidrogen",
+   "d": "Pengamatan udara atas (Pibal)",
+   "s": "ok",
+   "note": "",
+   "t": 1795392000000,
+   "by": "Taqy",
+   "inst": 1,
+   "full": 4,
+   "empty": 4
+  }
+ ],
+ "logs": [
+  {
+   "t": 1795388400000,
+   "id": "radar",
+   "from": "ok",
+   "to": "mnt",
+   "note": "Pemeliharaan rutin dimulai",
+   "by": "Mughni",
+   "j": "pm"
+  },
+  {
+   "t": 1795384800000,
+   "id": "dplb",
+   "from": "ok",
+   "to": "warn",
+   "note": "Koneksi data terputus-putus",
+   "by": "Taqy",
+   "j": "gangguan"
+  },
+  {
+   "t": 1795305600000,
+   "id": "h2",
+   "from": "ok",
+   "to": "ok",
+   "note": "Penerimaan 4 tabung isi",
+   "by": "Mughni",
+   "j": "cek"
+  },
+  {
+   "t": 1795219200000,
+   "id": "baro",
+   "j": "kal",
+   "from": "ok",
+   "to": "ok",
+   "note": "Kalibrasi terhadap barometer standar",
+   "by": "Ragil"
+  },
+  {
+   "t": 1795046400000,
+   "id": "awsd",
+   "j": "cm",
+   "from": "down",
+   "to": "ok",
+   "note": "Penggantian sensor kelembapan",
+   "by": "Arinta"
+  },
+  {
+   "t": 1794981600000,
+   "id": "awsd",
+   "j": "gangguan",
+   "from": "ok",
+   "to": "down",
+   "note": "Sensor kelembapan tidak terbaca",
+   "by": "Ragil"
+  }
+ ],
+ "techs": [
+  "Taqy",
+  "Mughni",
+  "Arinta",
+  "Ragil"
+ ],
+ "duty": [
+  "Taqy",
+  "Mughni",
+  "Arinta",
+  "Ragil"
+ ],
+ "dutyBy": {
+  "n": "Admin",
+  "t": 1795404494409
+ },
+ "dutyPerm": []
+}
