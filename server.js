@@ -60,12 +60,39 @@ function loadState() {
   if (fs.existsSync(STATE_FILE)) {
     state = JSON.parse(fs.readFileSync(STATE_FILE, 'utf8'));
     if (ensureLids(state)) writeState();
+    migrateData();
   } else {
     state = initState();
     ensureLids(state);
     writeState();
     console.log('File data baru dibuat dari seed.json (PIN Admin 1234, teknisi 0000 — segera ganti).');
   }
+}
+// Pembaruan daftar alat dari seed.json (dataVer lebih baru): PIN, teknisi on duty,
+// data tabung gas, dan log setelah periode laporan tetap dipertahankan.
+function migrateData() {
+  let seed; try { seed = JSON.parse(fs.readFileSync(SEED_FILE, 'utf8')); } catch (e) { return; }
+  const nv = Number(seed.dataVer) || 1, cv = Number(state.dataVer) || 1;
+  if (nv <= cv) return;
+  const bak = path.join(DATA_DIR, `state.sebelum-dataVer${nv}.json`);
+  fs.copyFileSync(STATE_FILE, bak);
+  const oldItems = Object.fromEntries((state.items || []).map(i => [i.id, i]));
+  const items = seed.items.map(i => {
+    const o = oldItems[i.id];
+    if (i.id === 'h2' && o) return { ...i, s: o.s, note: o.note, t: o.t, by: o.by, inst: o.inst, full: o.full, empty: o.empty, ...(o.psi != null ? { psi: o.psi } : {}) };
+    return { ...i };
+  });
+  const ids = new Set(items.map(i => i.id));
+  const lastSeed = Math.max(0, ...seed.logs.map(l => l.t));
+  const keep = (state.logs || []).filter(l => l.t > lastSeed && ids.has(l.id) && l.id !== 'h2');
+  // status terbaru alat mengikuti log yang dipertahankan
+  keep.slice().sort((a, b) => a.t - b.t).forEach(l => { const it = items.find(i => i.id === l.id); if (it && l.t >= it.t) { it.s = l.to; it.t = l.t; it.by = l.by; } });
+  state.items = items;
+  state.logs = seed.logs.map(l => ({ ...l })).concat(keep);
+  state.dataVer = nv; state.sample = false;
+  state.rev = Number(state.rev) + 1; state.updated = nowMs();
+  writeState();
+  console.log(`Daftar alat & log diperbarui ke dataVer ${nv} (${items.length} alat, ${state.logs.length} log). Cadangan: ${bak}`);
 }
 function writeState() {
   const tmp = STATE_FILE + '.tmp';
@@ -92,6 +119,7 @@ function cleanItems(input, old, allowMeta) {
     n.by = str(i.by, 150);
     n.t = Number.isFinite(+i.t) ? Math.trunc(+i.t) : o.t;
     if (o.id === 'h2') { n.inst = int0(i.inst, 99); n.full = int0(i.full, 99); n.empty = int0(i.empty, 99); const ps = i.psi === '' || i.psi == null ? null : Number(i.psi); if (ps != null && Number.isFinite(ps)) n.psi = Math.round(Math.max(0, Math.min(10000, ps)) * 10) / 10; else delete n.psi; }
+    if (Array.isArray(o.pts)) n.pts = cleanPts(i.pts, o.pts);
     if (allowMeta) { n.n = str(i.n != null ? i.n : o.n, 80); n.d = str(i.d != null ? i.d : o.d, 120); }
     return n;
   });
@@ -107,9 +135,27 @@ function readRaw(req, limit) {
     req.on('error', reject);
   });
 }
+// titik pemasangan (mis. AWOS: Met Garden / RWY 09 / RWY 27) — hanya untuk alat yang punya titik
+function ptOf(id, pt) {
+  const it = state && state.items.find(i => i.id === id);
+  return it && Array.isArray(it.pts) && it.pts.some(p => p.k === pt) ? String(pt) : null;
+}
+const KOND = ['B', 'R', 'RB'];
+function ymWita(t) { return new Date(t + 8 * 36e5).toISOString().slice(0, 7); }
+function cleanPts(inp, old) {
+  // struktur titik/sensor tetap dari server; yang boleh diubah hanya kondisi & keterangan sensor
+  const ym = ymWita(nowMs());
+  return old.map((p, pi) => ({ ...p, sensors: p.sensors.map((x, xi) => {
+    const ix = inp && inp[pi] && Array.isArray(inp[pi].sensors) ? inp[pi].sensors[xi] : null;
+    const c = ix && KOND.includes(ix.c) ? ix.c : x.c;
+    const n = { ...x, h: { ...(x.h || {}) }, c, ket: ix && ix.ket != null ? str(ix.ket, 200) : x.ket };
+    if (c !== x.c) n.h[ym] = c;
+    return n;
+  }) }));
+}
 function cleanLogs(input, ids) {
   return (Array.isArray(input) ? input : []).slice(-MAKS_LOG)
-    .filter(l => l && ids.includes(l.id))
+    .filter(l => l && ids.includes(l.id) && l.id !== 'h2') // tabung gas tidak masuk log
     .map(l => ({
       lid: LID.test(String(l.lid || '')) ? String(l.lid) : newLid(),
       t: Math.trunc(+l.t || 0), id: l.id,
@@ -117,6 +163,7 @@ function cleanLogs(input, ids) {
       from: STATUS.includes(l.from) ? l.from : 'ok',
       to: STATUS.includes(l.to) ? l.to : 'ok',
       note: str(l.note, 500), by: str(l.by, 150),
+      ...(ptOf(l.id, l.pt) ? { pt: String(l.pt) } : {}),
       ...(cleanPh(l.ph).length ? { ph: cleanPh(l.ph) } : {}),
       ...(l.ed && typeof l.ed === 'object' ? { ed: { n: str(l.ed.n, 80), t: Math.trunc(+l.ed.t || 0) } } : {}),
     }));
@@ -158,6 +205,20 @@ const cookie = (req, v, maxAge) => `STAMETOPS=${v}; Path=/; HttpOnly; SameSite=S
 
 async function handleApi(req, res, action) {
   if (action === 'state' && req.method === 'GET') return send(res, 200, { state: pub(state), me: me(getSession(req)) });
+  if (action === 'report' && req.method === 'GET') {
+    // laporan bulanan sesuai template asli — boleh diunduh semua pengguna
+    const u = new URL(req.url, 'http://x'), q = k => str(u.searchParams.get(k), 120);
+    const bulan = q('bulan'), now = ymWita(nowMs());
+    if (!/^\d{4}-(0[1-9]|1[0-2])$/.test(bulan) || bulan < '2026-01' || bulan > now) return send(res, 422, { error: 'Bulan laporan tidak valid' });
+    const o = { teknisi: q('teknisi'), nip: q('nip').replace(/[^\d ]/g, ''), kepala: q('kepala'), nipKepala: q('nipkepala').replace(/[^\d ]/g, '') };
+    const tg = Date.parse(q('tgl') + 'T12:00:00+08:00'); if (Number.isFinite(tg)) o.tgl = tg;
+    try {
+      let laporan; try { laporan = require('./lib/laporan'); } catch (e) { return send(res, 500, { error: 'Folder lib/ atau templates/ belum disalin ke server' }); }
+      const r = q('jenis') === 'awos' ? laporan.buildAwos(state, bulan, o) : laporan.buildPeralatan(state, bulan, o);
+      res.writeHead(200, { 'Content-Type': r.type, 'Content-Length': r.buf.length, 'Cache-Control': 'no-store', 'Content-Disposition': `attachment; filename="laporan.${r.name.split('.').pop()}"; filename*=UTF-8''${encodeURIComponent(r.name)}` });
+      return res.end(r.buf);
+    } catch (e) { console.error('Gagal membuat laporan:', e); return send(res, 500, { error: 'Gagal membuat laporan' }); }
+  }
   if (action === 'photo' && req.method === 'GET') {
     // foto hanya untuk Admin dan teknisi yang sudah masuk
     if (!me(getSession(req))) return send(res, 401, { error: 'Silakan masuk untuk melihat foto' });
@@ -253,7 +314,8 @@ async function handleApi(req, res, action) {
       if (!note) return send(res, 422, { error: 'Keterangan tidak boleh kosong' });
       const by = str(b.by, 150);
       if (!by) return send(res, 422, { error: 'Pilih minimal 1 petugas' });
-      if (state.items.some(i => i.id === b.id)) l.id = b.id;
+      if (state.items.some(i => i.id === b.id && i.id !== 'h2')) l.id = b.id;
+      { const pt = ptOf(l.id, b.pt); if (pt) l.pt = pt; else delete l.pt; }
       l.j = JENIS.includes(b.j) ? b.j : l.j;
       l.note = note; l.by = by;
       if (Number.isFinite(+b.t) && +b.t > 0) l.t = Math.trunc(+b.t);
@@ -308,8 +370,12 @@ function serveStatic(req, res, p) {
   if (!f.startsWith(PUBLIC_DIR + path.sep)) return false; // cegah akses ke luar folder public
   const ext = path.extname(f).toLowerCase();
   if (!MIME[ext] || !fs.existsSync(f) || !fs.statSync(f).isFile()) return false;
-  const noCache = ext === '.html' || rel === '/sw.js';
-  res.writeHead(200, { 'Content-Type': MIME[ext], 'Cache-Control': noCache ? 'no-cache' : 'public, max-age=86400', 'X-Content-Type-Options': 'nosniff', ...(ext === '.html' ? { 'X-Frame-Options': 'SAMEORIGIN' } : {}) });
+  // html/js/css selalu dicek ulang ke server (pakai ETag) agar browser tidak memakai versi lama setelah update
+  const st = fs.statSync(f), etag = `"${st.size.toString(36)}-${Math.trunc(st.mtimeMs).toString(36)}"`;
+  const noCache = ['.html', '.js', '.css', '.webmanifest'].includes(ext);
+  const hd = { 'Content-Type': MIME[ext], 'Cache-Control': noCache ? 'no-cache' : 'public, max-age=86400', ETag: etag, 'X-Content-Type-Options': 'nosniff', ...(ext === '.html' ? { 'X-Frame-Options': 'SAMEORIGIN' } : {}) };
+  if (req.headers['if-none-match'] === etag) { res.writeHead(304, hd); res.end(); return true; }
+  res.writeHead(200, hd);
   if (req.method === 'HEAD') { res.end(); return true; }
   fs.createReadStream(f).pipe(res);
   return true;

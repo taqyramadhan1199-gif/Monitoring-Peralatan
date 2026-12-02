@@ -60,3 +60,12 @@ Agar online 24 jam, hubungkan repository ke Railway: **New Project → Deploy fr
 Salin seluruh folder `data` (berisi `state.json` dan `photos/`), atau dari dashboard: **Log & Kalender → Cadangan Data → Salin JSON**.
 
 Jangan mengunggah `data/state.json` atau `data/photos/` ke GitHub (sudah dicegah `.gitignore`), karena berisi data log, PIN, dan foto.
+
+## Laporan bulanan resmi
+
+Tab **Log & Kalender → Laporan Bulanan** (atau menu Statistik) membuat file sesuai format laporan resmi:
+
+- **Laporan Peralatan (.xlsx)** dari `templates/laporan-peralatan.xlsx`
+- **Laporan AWOS Kat III (.docx)** dari `templates/laporan-awos.docx`
+
+Kondisi diambil dari data dashboard pada akhir bulan yang dipilih. Keterangan Januari–November 2026 memakai isi laporan asli (`templates/riwayat-laporan.json`); bulan sesudahnya ditambah kejadian (kalibrasi/PM/CM/gangguan) dari log. File tidak memuat tanda tangan. Semua pengguna boleh mengunduh laporan dan data log; foto hanya ikut untuk Admin/teknisi.

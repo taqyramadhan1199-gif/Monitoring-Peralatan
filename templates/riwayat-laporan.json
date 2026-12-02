@@ -1,0 +1,1614 @@
+{
+ "alat": {
+  "2026-01": {
+   "tbk": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tbb": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmax": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmin": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awss": [
+    "PM terakhir tgl 28-10-2024, Kalibrasi tgl 26-01-2026"
+   ],
+   "barohg": [],
+   "bgraph": [
+    "Timer Analog tidak berputar sejak 29 November 2021"
+   ],
+   "baro": [
+    "Bypass Baterai 16-01-2026"
+   ],
+   "hvas": [
+    "Penggantian carbon brush tgl 25 November 2025"
+   ],
+   "arws": [
+    "Motor shyncronous rusak, On kembali sejak 26 Oktober 2022"
+   ],
+   "awos3": [
+    "Penggantian sensor ORG runway 27 pada tgl 27 Agustus 2024",
+    "Penggantian sensor temp metgarden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS, Penggantian sensor temp rwy 27 tgl 03 Februari 2025, Penggantian sensor temp rwy 09 tgl 26 Januari 2026, Kalibrasi tgl 26-01-2026",
+    "PM Terakhir tgl 2 desember 2024",
+    "Pemasangan 1 buah mars fan di Met Garden tgl 14 November 2023",
+    "Penggantian motor blower rwy 27 tgl 15 November 2023",
+    "Pemasangan access point Met Garden, rwy 09, dan rwy 27 tgl 17 Nov 2023",
+    "Penggantian Sensor Optical Rain Gauge tgl 27 Agustus 2024",
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "Penggantian Sensor ALS 30 November 2025"
+   ],
+   "obs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "hell": [
+    "Kalibrasi tgl 26-01-2026. Penggantian PH Hillman tgl 15 Maret 2024"
+   ],
+   "theo": [
+    "Penggantian tanggal 19 Mei 2023. Kalibrasi tgl 26-01-2026"
+   ],
+   "cs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awsd": [
+    "Kalibrasi tgl 26-01-2026, Penggantian water level 18-06-2025, Photocell 30-06-2025"
+   ],
+   "radar": [
+    "Pencucian radome tgl 20 Agustus 2024",
+    "CM radar tgl 12 Sep 2024, Ganti PC server A9257 (host)",
+    "CM radar tgl 19 Okt 2024, ganti fan blower cabinet 3 unit, pemasangan ATS/AMF ruang genset",
+    "CM radar tgl 11 Juni 2025, Pemasangan Arrester, Penggantian Accu genset radar",
+    "CM radar tgl 15 Juli 2025, Penggantian UPS eksternal 10KVA, fan MRP dan 2 unit fan kabinet"
+   ],
+   "nwp": [
+    "CM synergie 7-8 Desember 2021"
+   ],
+   "cmss": [
+    "Com Lenovo telah dilakukan penggantian sejak th. 2020"
+   ],
+   "aftn": [
+    "Status ON sejak 26 Oktober 2022"
+   ],
+   "dbdr": [
+    "Status On Sejak tgl 03 Maret 2021, Penggantian Display tgl 25 Februari 2024"
+   ],
+   "dplb": [
+    "Status On kembali sejak 24 Agustus 2022 (sudah dilakukan penggantian UPS)"
+   ],
+   "gsr": [
+    "Penggantian filter udara, solar dan filter oli pada 19 september 2024"
+   ],
+   "gss": [
+    "Penggantian aki tgl 11 Juni 2025",
+    "Perbaikan radiator genset tgl 15 November 2023",
+    "Penggantian filter solar dan filter oli tgl 15 November 2023"
+   ],
+   "inast": [],
+   "inla": [
+    "Upgrade bandwidth dari 8 Mbps ke 15 Mbps tgl 11-04-2023"
+   ],
+   "inih": [],
+   "inic": [],
+   "apar": [
+    "Diisi tgl 28-10-2025, expired tgl 28-10-2026"
+   ]
+  },
+  "2026-02": {
+   "tbk": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tbb": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmax": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmin": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awss": [
+    "PM terakhir tgl 28-10-2024, Kalibrasi tgl 26-01-2026"
+   ],
+   "barohg": [],
+   "bgraph": [
+    "Timer Analog tidak berputar sejak 29 November 2021"
+   ],
+   "baro": [
+    "Bypass Baterai 16-01-2026"
+   ],
+   "hvas": [
+    "Penggantian carbon brush tgl 25 November 2025"
+   ],
+   "arws": [
+    "Motor shyncronous rusak, On kembali sejak 26 Oktober 2022"
+   ],
+   "awos3": [
+    "Penggantian sensor ORG runway 27 pada tgl 27 Agustus 2024",
+    "Penggantian sensor temp metgarden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS, Penggantian sensor temp rwy 27 tgl 03 Februari 2025, Penggantian sensor temp rwy 09 tgl 26 Januari 2026, Kalibrasi tgl 26-01-2026",
+    "PM Terakhir tgl 2 desember 2024",
+    "Pemasangan 1 buah mars fan di Met Garden tgl 14 November 2023",
+    "Penggantian motor blower rwy 27 tgl 15 November 2023",
+    "Pemasangan access point Met Garden, rwy 09, dan rwy 27 tgl 17 Nov 2023",
+    "Penggantian Sensor Optical Rain Gauge tgl 27 Agustus 2024",
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "Penggantian Sensor ALS 30 November 2025"
+   ],
+   "obs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "hell": [
+    "Kalibrasi tgl 26-01-2026. Penggantian PH Hillman tgl 15 Maret 2024"
+   ],
+   "theo": [
+    "Penggantian tanggal 19 Mei 2023. Kalibrasi tgl 26-01-2026"
+   ],
+   "cs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awsd": [
+    "Kalibrasi tgl 26-01-2026, Penggantian water level 18-06-2025, Photocell 30-06-2025"
+   ],
+   "radar": [
+    "Pencucian radome tgl 20 Agustus 2024",
+    "CM radar tgl 12 Sep 2024, Ganti PC server A9257 (host)",
+    "CM radar tgl 19 Okt 2024, ganti fan blower cabinet 3 unit, pemasangan ATS/AMF ruang genset",
+    "CM radar tgl 11 Juni 2025, Pemasangan Arrester, Penggantian Accu genset radar",
+    "CM radar tgl 15 Juli 2025, Penggantian UPS eksternal 10KVA, fan MRP dan 2 unit fan kabinet"
+   ],
+   "nwp": [
+    "CM synergie 7-8 Desember 2021"
+   ],
+   "cmss": [
+    "Com Lenovo telah dilakukan penggantian sejak th. 2020"
+   ],
+   "aftn": [
+    "Status ON sejak 26 Oktober 2022"
+   ],
+   "dbdr": [
+    "Status On Sejak tgl 03 Maret 2021, Penggantian Display tgl 25 Februari 2024"
+   ],
+   "dplb": [
+    "Status On kembali sejak 24 Agustus 2022 (sudah dilakukan penggantian UPS)"
+   ],
+   "gsr": [
+    "Penggantian filter udara, solar dan filter oli pada 19 september 2024"
+   ],
+   "gss": [
+    "Penggantian aki tgl 11 Juni 2025",
+    "Perbaikan radiator genset tgl 15 November 2023",
+    "Penggantian filter solar dan filter oli tgl 15 November 2023"
+   ],
+   "inast": [],
+   "inla": [
+    "Upgrade bandwidth dari 8 Mbps ke 15 Mbps tgl 11-04-2023"
+   ],
+   "inih": [],
+   "inic": [],
+   "apar": [
+    "Diisi tgl 28-10-2025, expired tgl 28-10-2026"
+   ]
+  },
+  "2026-03": {
+   "tbk": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tbb": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmax": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmin": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awss": [
+    "PM terakhir tgl 28-10-2024, Kalibrasi tgl 26-01-2026"
+   ],
+   "barohg": [],
+   "bgraph": [
+    "Timer Analog tidak berputar sejak 29 November 2021"
+   ],
+   "baro": [
+    "Bypass Baterai 16-01-2026"
+   ],
+   "hvas": [
+    "Penggantian carbon brush tgl 25 November 2025"
+   ],
+   "arws": [
+    "Motor shyncronous rusak, On kembali sejak 26 Oktober 2022"
+   ],
+   "awos3": [
+    "Penggantian sensor ORG runway 27 pada tgl 27 Agustus 2024",
+    "Penggantian sensor temp metgarden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS, Penggantian sensor temp rwy 27 tgl 03 Februari 2025, Penggantian sensor temp rwy 09 tgl 26 Januari 2026, Kalibrasi tgl 26-01-2026",
+    "PM Terakhir tgl 2 desember 2024",
+    "Pemasangan 1 buah mars fan di Met Garden tgl 14 November 2023",
+    "Penggantian motor blower rwy 27 tgl 15 November 2023",
+    "Pemasangan access point Met Garden, rwy 09, dan rwy 27 tgl 17 Nov 2023",
+    "Penggantian Sensor Optical Rain Gauge tgl 27 Agustus 2024",
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "Penggantian Sensor ALS 30 November 2025"
+   ],
+   "obs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "hell": [
+    "Kalibrasi tgl 26-01-2026. Penggantian PH Hillman tgl 15 Maret 2024"
+   ],
+   "theo": [
+    "Penggantian tanggal 19 Mei 2023. Kalibrasi tgl 26-01-2026"
+   ],
+   "cs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awsd": [
+    "Kalibrasi tgl 26-01-2026, Penggantian water level 18-06-2025, Photocell 30-06-2025"
+   ],
+   "radar": [
+    "Pencucian radome tgl 20 Agustus 2024",
+    "CM radar tgl 12 Sep 2024, Ganti PC server A9257 (host)",
+    "CM radar tgl 19 Okt 2024, ganti fan blower cabinet 3 unit, pemasangan ATS/AMF ruang genset",
+    "CM radar tgl 11 Juni 2025, Pemasangan Arrester, Penggantian Accu genset radar",
+    "CM radar tgl 15 Juli 2025, Penggantian UPS eksternal 10KVA, fan MRP dan 2 unit fan kabinet"
+   ],
+   "nwp": [
+    "CM synergie 7-8 Desember 2021"
+   ],
+   "cmss": [
+    "Com Lenovo telah dilakukan penggantian sejak th. 2020"
+   ],
+   "aftn": [
+    "Status ON sejak 26 Oktober 2022"
+   ],
+   "dbdr": [
+    "Status On Sejak tgl 03 Maret 2021, Penggantian Display tgl 25 Februari 2024"
+   ],
+   "dplb": [
+    "Status On kembali sejak 24 Agustus 2022 (sudah dilakukan penggantian UPS)"
+   ],
+   "gsr": [
+    "Penggantian filter udara, solar dan filter oli pada 19 september 2024"
+   ],
+   "gss": [
+    "Penggantian aki tgl 11 Juni 2025",
+    "Perbaikan radiator genset tgl 15 November 2023",
+    "Penggantian filter solar dan filter oli tgl 15 November 2023"
+   ],
+   "inast": [],
+   "inla": [
+    "Upgrade bandwidth dari 8 Mbps ke 15 Mbps tgl 11-04-2023"
+   ],
+   "inih": [],
+   "inic": [],
+   "apar": [
+    "Diisi tgl 28-10-2025, expired tgl 28-10-2026"
+   ]
+  },
+  "2026-04": {
+   "tbk": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tbb": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmax": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmin": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awss": [
+    "PM terakhir tgl 28-10-2024, Kalibrasi tgl 26-01-2026"
+   ],
+   "barohg": [],
+   "bgraph": [
+    "Timer Analog tidak berputar sejak 29 November 2021"
+   ],
+   "baro": [
+    "Bypass Baterai 16-01-2026"
+   ],
+   "hvas": [
+    "Penggantian carbon brush tgl 25 November 2025"
+   ],
+   "arws": [
+    "Motor shyncronous rusak, On kembali sejak 26 Oktober 2022"
+   ],
+   "awos3": [
+    "Penggantian sensor ORG runway 27 pada tgl 27 Agustus 2024",
+    "Penggantian sensor temp metgarden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS, Penggantian sensor temp rwy 27 tgl 03 Februari 2025, Penggantian sensor temp rwy 09 tgl 26 Januari 2026, Kalibrasi tgl 26-01-2026",
+    "PM Terakhir tgl 2 desember 2024",
+    "Pemasangan 1 buah mars fan di Met Garden tgl 14 November 2023",
+    "Penggantian motor blower rwy 27 tgl 15 November 2023",
+    "Pemasangan access point Met Garden, rwy 09, dan rwy 27 tgl 17 Nov 2023",
+    "Penggantian Sensor Optical Rain Gauge tgl 27 Agustus 2024",
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "Penggantian Sensor ALS 30 November 2025"
+   ],
+   "obs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "hell": [
+    "Kalibrasi tgl 26-01-2026. Penggantian PH Hillman tgl 15 Maret 2024"
+   ],
+   "theo": [
+    "Penggantian tanggal 19 Mei 2023. Kalibrasi tgl 26-01-2026"
+   ],
+   "cs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awsd": [
+    "Kalibrasi tgl 26-01-2026, Penggantian water level 18-06-2025, Photocell 30-06-2025"
+   ],
+   "radar": [
+    "Pencucian radome tgl 15 April 2026",
+    "CM radar tgl 12 Sep 2024, Ganti PC server A9257 (host)",
+    "CM radar tgl 19 Okt 2024, ganti fan blower cabinet 3 unit, pemasangan ATS/AMF ruang genset",
+    "CM radar tgl 11 Juni 2025, Pemasangan Arrester, Penggantian Accu genset radar",
+    "CM radar tgl 15 Juli 2025, Penggantian UPS eksternal 10KVA, fan MRP dan 2 unit fan kabinet"
+   ],
+   "nwp": [
+    "CM synergie 7-8 Desember 2021"
+   ],
+   "cmss": [
+    "Com Lenovo telah dilakukan penggantian sejak th. 2020"
+   ],
+   "aftn": [
+    "Status ON sejak 26 Oktober 2022"
+   ],
+   "dbdr": [
+    "Status On Sejak tgl 03 Maret 2021, Penggantian Display tgl 25 Februari 2024"
+   ],
+   "dplb": [
+    "Status On kembali sejak 24 Agustus 2022 (sudah dilakukan penggantian UPS)"
+   ],
+   "gsr": [
+    "Penggantian filter udara, solar dan filter oli pada 19 september 2024"
+   ],
+   "gss": [
+    "Penggantian aki tgl 11 Juni 2025",
+    "Perbaikan radiator genset tgl 15 November 2023",
+    "Penggantian filter solar dan filter oli tgl 15 November 2023"
+   ],
+   "inast": [],
+   "inla": [
+    "Upgrade bandwidth dari 8 Mbps ke 15 Mbps tgl 11-04-2023"
+   ],
+   "inih": [],
+   "inic": [],
+   "apar": [
+    "Diisi tgl 28-10-2025, expired tgl 28-10-2026"
+   ]
+  },
+  "2026-05": {
+   "tbk": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tbb": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmax": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmin": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awss": [
+    "PM terakhir tgl 28-10-2024, Kalibrasi tgl 26-01-2026"
+   ],
+   "barohg": [],
+   "bgraph": [
+    "Timer Analog tidak berputar sejak 29 November 2021"
+   ],
+   "baro": [
+    "Bypass Baterai 16-01-2026"
+   ],
+   "hvas": [
+    "Penggantian carbon brush tgl 25 November 2025"
+   ],
+   "arws": [
+    "Motor shyncronous rusak, On kembali sejak 26 Oktober 2022"
+   ],
+   "awos3": [
+    "Penggantian sensor ORG runway 27 pada tgl 27 Agustus 2024",
+    "Penggantian sensor temp metgarden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS, Penggantian sensor temp rwy 27 tgl 03 Februari 2025, Penggantian sensor temp rwy 09 tgl 26 Januari 2026, Kalibrasi tgl 26-01-2026",
+    "PM Terakhir tgl 2 desember 2024",
+    "Pemasangan 1 buah mars fan di Met Garden tgl 14 November 2023",
+    "Penggantian motor blower rwy 27 tgl 15 November 2023",
+    "Pemasangan access point Met Garden, rwy 09, dan rwy 27 tgl 17 Nov 2023",
+    "Penggantian Sensor Optical Rain Gauge tgl 27 Agustus 2024",
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "Penggantian Sensor ALS 30 November 2025",
+    "Penggantian Ceilometer dan Blower rwy 09 tgl 30 Mei 2026"
+   ],
+   "obs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "hell": [
+    "Kalibrasi tgl 26-01-2026. Penggantian PH Hillman tgl 15 Maret 2024"
+   ],
+   "theo": [
+    "Penggantian tanggal 19 Mei 2023. Kalibrasi tgl 26-01-2026"
+   ],
+   "cs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awsd": [
+    "Kalibrasi tgl 26-01-2026, Penggantian water level 18-06-2025, Photocell 30-06-2025"
+   ],
+   "radar": [
+    "Pencucian radome tgl 15 April 2026",
+    "CM radar tgl 12 Sep 2024, Ganti PC server A9257 (host)",
+    "CM radar tgl 19 Okt 2024, ganti fan blower cabinet 3 unit, pemasangan ATS/AMF ruang genset",
+    "CM radar tgl 11 Juni 2025, Pemasangan Arrester, Penggantian Accu genset radar",
+    "CM radar tgl 15 Juli 2025, Penggantian UPS eksternal 10KVA, fan MRP dan 2 unit fan kabinet",
+    "CM radar tgl 18-21 Mei 2026"
+   ],
+   "nwp": [
+    "CM synergie 7-8 Desember 2021"
+   ],
+   "cmss": [
+    "Com Lenovo telah dilakukan penggantian sejak th. 2020"
+   ],
+   "aftn": [
+    "Status ON sejak 26 Oktober 2022"
+   ],
+   "dbdr": [
+    "Status On Sejak tgl 03 Maret 2021, Penggantian Display tgl 25 Februari 2024"
+   ],
+   "dplb": [
+    "Status On kembali sejak 24 Agustus 2022 (sudah dilakukan penggantian UPS)"
+   ],
+   "gsr": [
+    "Penggantian filter udara, solar dan filter oli pada 19 september 2024"
+   ],
+   "gss": [
+    "Penggantian aki tgl 11 Juni 2025",
+    "Perbaikan radiator genset tgl 15 November 2023",
+    "Penggantian filter solar dan filter oli tgl 15 November 2023"
+   ],
+   "inast": [],
+   "inla": [
+    "Upgrade bandwidth dari 8 Mbps ke 15 Mbps tgl 11-04-2023"
+   ],
+   "inih": [],
+   "inic": [],
+   "apar": [
+    "Diisi tgl 28-10-2025, expired tgl 28-10-2026"
+   ]
+  },
+  "2026-06": {
+   "tbk": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tbb": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmax": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmin": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awss": [
+    "PM terakhir tgl 28-10-2024, Kalibrasi tgl 26-01-2026"
+   ],
+   "barohg": [],
+   "bgraph": [
+    "Timer Analog tidak berputar sejak 29 November 2021"
+   ],
+   "baro": [
+    "Bypass Baterai 16-01-2026"
+   ],
+   "hvas": [
+    "Penggantian carbon brush tgl 25 November 2025"
+   ],
+   "arws": [
+    "Motor shyncronous rusak, On kembali sejak 26 Oktober 2022"
+   ],
+   "awos3": [
+    "Penggantian sensor ORG runway 27 pada tgl 27 Agustus 2024",
+    "Penggantian sensor temp metgarden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS, Penggantian sensor temp rwy 27 tgl 03 Februari 2025, Penggantian sensor temp rwy 09 tgl 26 Januari 2026, Kalibrasi tgl 26-01-2026",
+    "PM Terakhir tgl 2 desember 2024",
+    "Pemasangan 1 buah mars fan di Met Garden tgl 14 November 2023",
+    "Penggantian motor blower rwy 27 tgl 15 November 2023",
+    "Pemasangan access point Met Garden, rwy 09, dan rwy 27 tgl 17 Nov 2023",
+    "Penggantian Sensor Optical Rain Gauge tgl 27 Agustus 2024",
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "Penggantian Sensor ALS 30 November 2025",
+    "Penggantian Ceilometer dan Blower rwy 09 tgl 30 Mei 2026"
+   ],
+   "obs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "hell": [
+    "Kalibrasi tgl 26-01-2026. Penggantian PH Hillman tgl 15 Maret 2024"
+   ],
+   "theo": [
+    "Penggantian tanggal 19 Mei 2023. Kalibrasi tgl 26-01-2026"
+   ],
+   "cs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awsd": [
+    "Kalibrasi tgl 26-01-2026, Penggantian water level 18-06-2025, Photocell 30-06-2025"
+   ],
+   "radar": [
+    "Pencucian radome tgl 15 April 2026",
+    "CM radar tgl 12 Sep 2024, Ganti PC server A9257 (host)",
+    "CM radar tgl 19 Okt 2024, ganti fan blower cabinet 3 unit, pemasangan ATS/AMF ruang genset",
+    "CM radar tgl 11 Juni 2025, Pemasangan Arrester, Penggantian Accu genset radar",
+    "CM radar tgl 15 Juli 2025, Penggantian UPS eksternal 10KVA, fan MRP dan 2 unit fan kabinet",
+    "CM radar tgl 18-21 Mei 2026"
+   ],
+   "nwp": [
+    "CM synergie 7-8 Desember 2021"
+   ],
+   "cmss": [
+    "Com Lenovo telah dilakukan penggantian sejak th. 2020"
+   ],
+   "aftn": [
+    "Status ON sejak 26 Oktober 2022"
+   ],
+   "dbdr": [
+    "Status On Sejak tgl 03 Maret 2021, Penggantian Display tgl 25 Februari 2024"
+   ],
+   "dplb": [
+    "Status On kembali sejak 24 Agustus 2022 (sudah dilakukan penggantian UPS)"
+   ],
+   "gsr": [
+    "Penggantian filter udara, solar dan filter oli pada 19 september 2024"
+   ],
+   "gss": [
+    "Penggantian aki tgl 11 Juni 2025",
+    "Perbaikan radiator genset tgl 15 November 2023",
+    "Penggantian filter solar dan filter oli tgl 15 November 2023"
+   ],
+   "inast": [],
+   "inla": [
+    "Upgrade bandwidth dari 8 Mbps ke 15 Mbps tgl 11-04-2023"
+   ],
+   "inih": [],
+   "inic": [],
+   "apar": [
+    "Diisi tgl 28-10-2025, expired tgl 28-10-2026"
+   ]
+  },
+  "2026-07": {
+   "tbk": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tbb": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmax": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmin": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awss": [
+    "PM terakhir tgl 28-10-2024, Kalibrasi tgl 26-01-2026"
+   ],
+   "barohg": [],
+   "bgraph": [
+    "Timer Analog tidak berputar sejak 29 November 2021"
+   ],
+   "baro": [
+    "Bypass Baterai 16-01-2026"
+   ],
+   "hvas": [
+    "Penggantian carbon brush tgl 25 November 2025"
+   ],
+   "arws": [
+    "Motor shyncronous rusak, On kembali sejak 26 Oktober 2022"
+   ],
+   "awos3": [
+    "Penggantian sensor ORG runway 27 pada tgl 27 Agustus 2024",
+    "Penggantian sensor temp metgarden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS, Penggantian sensor temp rwy 27 tgl 03 Februari 2025, Penggantian sensor temp rwy 09 tgl 26 Januari 2026, Kalibrasi tgl 26-01-2026",
+    "PM Terakhir tgl 2 desember 2024",
+    "Pemasangan 1 buah mars fan di Met Garden tgl 14 November 2023",
+    "Penggantian motor blower rwy 27 tgl 15 November 2023",
+    "Pemasangan access point Met Garden, rwy 09, dan rwy 27 tgl 17 Nov 2023",
+    "Penggantian Sensor Optical Rain Gauge tgl 27 Agustus 2024",
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "Penggantian Sensor ALS 30 November 2025",
+    "Penggantian Ceilometer dan Blower rwy 09 tgl 30 Mei 2026"
+   ],
+   "obs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "hell": [
+    "Kalibrasi tgl 26-01-2026. Penggantian PH Hillman tgl 15 Maret 2024"
+   ],
+   "theo": [
+    "Penggantian tanggal 19 Mei 2023. Kalibrasi tgl 26-01-2026"
+   ],
+   "cs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awsd": [
+    "Kalibrasi tgl 26-01-2026, Penggantian water level 18-06-2025, Photocell 30-06-2025"
+   ],
+   "radar": [
+    "Pencucian radome tgl 15 April 2026",
+    "CM radar tgl 12 Sep 2024, Ganti PC server A9257 (host)",
+    "CM radar tgl 19 Okt 2024, ganti fan blower cabinet 3 unit, pemasangan ATS/AMF ruang genset",
+    "CM radar tgl 11 Juni 2025, Pemasangan Arrester, Penggantian Accu genset radar",
+    "CM radar tgl 15 Juli 2025, Penggantian UPS eksternal 10KVA, fan MRP dan 2 unit fan kabinet",
+    "CM radar tgl 18-21 Mei 2026"
+   ],
+   "nwp": [
+    "CM synergie 7-8 Desember 2021"
+   ],
+   "cmss": [
+    "Com Lenovo telah dilakukan penggantian sejak th. 2020"
+   ],
+   "aftn": [
+    "Status ON sejak 26 Oktober 2022"
+   ],
+   "dbdr": [
+    "Status On Sejak tgl 03 Maret 2021, Penggantian Display tgl 25 Februari 2024"
+   ],
+   "dplb": [
+    "Status On kembali sejak 24 Agustus 2022 (sudah dilakukan penggantian UPS)"
+   ],
+   "gsr": [
+    "Penggantian filter udara, solar dan filter oli pada 19 september 2024"
+   ],
+   "gss": [
+    "Penggantian aki tgl 11 Juni 2025",
+    "Perbaikan radiator genset tgl 15 November 2023",
+    "Penggantian filter solar dan filter oli tgl 15 November 2023"
+   ],
+   "inast": [],
+   "inla": [
+    "Upgrade bandwidth dari 8 Mbps ke 15 Mbps tgl 11-04-2023"
+   ],
+   "inih": [],
+   "inic": [],
+   "apar": [
+    "Diisi tgl 28-10-2025, expired tgl 28-10-2026"
+   ]
+  },
+  "2026-08": {
+   "tbk": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tbb": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmax": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmin": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awss": [
+    "PM terakhir tgl 28-10-2024, Kalibrasi tgl 26-01-2026"
+   ],
+   "barohg": [],
+   "bgraph": [
+    "Timer Analog tidak berputar sejak 29 November 2021"
+   ],
+   "baro": [
+    "Bypass Baterai 16-01-2026"
+   ],
+   "hvas": [
+    "Penggantian carbon brush tgl 25 November 2025"
+   ],
+   "arws": [
+    "Motor shyncronous rusak sejak tahun 2022"
+   ],
+   "awos3": [
+    "Penggantian sensor ORG runway 27 pada tgl 27 Agustus 2024",
+    "Penggantian sensor temp metgarden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS, Penggantian sensor temp rwy 27 tgl 03 Februari 2025, Penggantian sensor temp rwy 09 tgl 26 Januari 2026, Kalibrasi tgl 26-01-2026",
+    "PM Terakhir tgl 2 desember 2024",
+    "Pemasangan 1 buah mars fan di Met Garden tgl 14 November 2023",
+    "Penggantian motor blower rwy 27 tgl 15 November 2023",
+    "Pemasangan access point Met Garden, rwy 09, dan rwy 27 tgl 17 Nov 2023",
+    "Penggantian Sensor Optical Rain Gauge tgl 27 Agustus 2024",
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "Penggantian Sensor ALS 30 November 2025",
+    "Penggantian Ceilometer dan Blower rwy 09 tgl 30 Mei 2026"
+   ],
+   "obs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "hell": [
+    "Kalibrasi tgl 26-01-2026. Penggantian PH Hillman tgl 15 Maret 2024"
+   ],
+   "theo": [
+    "Penggantian tanggal 19 Mei 2023. Kalibrasi tgl 26-01-2026"
+   ],
+   "cs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awsd": [
+    "Kalibrasi tgl 26-01-2026, Penggantian water level 01-09-2026, Photocell 30-06-2025"
+   ],
+   "radar": [
+    "Pencucian radome tgl 15 April 2026",
+    "CM radar tgl 12 Sep 2024, Ganti PC server A9257 (host)",
+    "CM radar tgl 19 Okt 2024, ganti fan blower cabinet 3 unit, pemasangan ATS/AMF ruang genset",
+    "CM radar tgl 11 Juni 2025, Pemasangan Arrester, Penggantian Accu genset radar",
+    "CM radar tgl 15 Juli 2025, Penggantian UPS eksternal 10KVA, fan MRP dan 2 unit fan kabinet",
+    "CM radar tgl 18-21 Mei 2026"
+   ],
+   "nwp": [
+    "CM synergie 7-8 Desember 2021"
+   ],
+   "cmss": [
+    "Com Lenovo telah dilakukan penggantian sejak th. 2020"
+   ],
+   "aftn": [
+    "Status ON sejak 26 Oktober 2022"
+   ],
+   "dbdr": [
+    "Status On Sejak tgl 03 Maret 2021, Penggantian Display tgl 25 Februari 2024"
+   ],
+   "dplb": [
+    "Status On kembali sejak 24 Agustus 2022 (sudah dilakukan penggantian UPS)"
+   ],
+   "gsr": [
+    "Penggantian filter udara, solar dan filter oli pada 19 september 2024"
+   ],
+   "gss": [
+    "Penggantian aki tgl 11 Juni 2025",
+    "Perbaikan radiator genset tgl 15 November 2023",
+    "Penggantian filter solar dan filter oli tgl 15 November 2023"
+   ],
+   "inast": [],
+   "inla": [
+    "Upgrade bandwidth dari 8 Mbps ke 15 Mbps tgl 11-04-2023"
+   ],
+   "inih": [],
+   "inic": [],
+   "apar": [
+    "Diisi tgl 28-10-2025, expired tgl 28-10-2026"
+   ]
+  },
+  "2026-09": {
+   "tbk": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tbb": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmax": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmin": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awss": [
+    "PM terakhir tgl 28-10-2024, Kalibrasi tgl 26-01-2026"
+   ],
+   "barohg": [],
+   "bgraph": [
+    "Timer Analog tidak berputar sejak 29 November 2021"
+   ],
+   "baro": [
+    "Bypass Baterai 16-01-2026"
+   ],
+   "hvas": [
+    "Penggantian carbon brush tgl 25 November 2025"
+   ],
+   "arws": [
+    "Motor shyncronous rusak sejak tahun 2022"
+   ],
+   "awos3": [
+    "Penggantian sensor ORG runway 27 pada tgl 27 Agustus 2024",
+    "Penggantian sensor temp metgarden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS, Penggantian sensor temp rwy 27 tgl 03 Februari 2025, Penggantian sensor temp rwy 09 tgl 26 Januari 2026, Kalibrasi tgl 26-01-2026",
+    "PM Terakhir tgl 2 desember 2024",
+    "Pemasangan 1 buah mars fan di Met Garden tgl 14 November 2023",
+    "Penggantian motor blower rwy 27 tgl 15 November 2023",
+    "Pemasangan access point Met Garden, rwy 09, dan rwy 27 tgl 17 Nov 2023",
+    "Penggantian Sensor Optical Rain Gauge tgl 27 Agustus 2024",
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "Penggantian Sensor ALS 30 November 2025",
+    "Penggantian Ceilometer dan Blower rwy 09 tgl 30 Mei 2026"
+   ],
+   "obs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "hell": [
+    "Kalibrasi tgl 26-01-2026. Penggantian PH Hillman tgl 15 Maret 2024"
+   ],
+   "theo": [
+    "Penggantian tanggal 19 Mei 2023. Kalibrasi tgl 26-01-2026"
+   ],
+   "cs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awsd": [
+    "Kalibrasi tgl 26-01-2026, Penggantian water level 01-09-2026, Photocell 30-06-2025"
+   ],
+   "radar": [
+    "Pencucian radome tgl 15 April 2026",
+    "CM radar tgl 12 Sep 2024, Ganti PC server A9257 (host)",
+    "CM radar tgl 19 Okt 2024, ganti fan blower cabinet 3 unit, pemasangan ATS/AMF ruang genset",
+    "CM radar tgl 11 Juni 2025, Pemasangan Arrester, Penggantian Accu genset radar",
+    "CM radar tgl 15 Juli 2025, Penggantian UPS eksternal 10KVA, fan MRP dan 2 unit fan kabinet",
+    "CM radar tgl 18-21 Mei 2026"
+   ],
+   "nwp": [
+    "CM synergie 7-8 Desember 2021"
+   ],
+   "cmss": [
+    "Com Lenovo telah dilakukan penggantian sejak th. 2020"
+   ],
+   "aftn": [
+    "Status ON sejak 26 Oktober 2022"
+   ],
+   "dbdr": [
+    "Status On Sejak tgl 03 Maret 2021, Penggantian Display tgl 25 Februari 2024"
+   ],
+   "dplb": [
+    "Status On kembali sejak 24 Agustus 2022 (sudah dilakukan penggantian UPS)"
+   ],
+   "gsr": [
+    "Penggantian filter udara, solar dan filter oli pada 19 september 2024"
+   ],
+   "gss": [
+    "Penggantian aki tgl 11 Juni 2025",
+    "Perbaikan radiator genset tgl 15 November 2023",
+    "Penggantian filter solar dan filter oli tgl 15 November 2023"
+   ],
+   "inast": [],
+   "inla": [
+    "Upgrade bandwidth dari 8 Mbps ke 15 Mbps tgl 11-04-2023"
+   ],
+   "inih": [],
+   "inic": [],
+   "apar": [
+    "Diisi tgl 28-10-2025, expired tgl 28-10-2026"
+   ]
+  },
+  "2026-10": {
+   "tbk": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tbb": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmax": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmin": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awss": [
+    "PM terakhir tgl 28-10-2024, Kalibrasi tgl 26-01-2026"
+   ],
+   "barohg": [],
+   "bgraph": [
+    "Timer Analog tidak berputar sejak 29 November 2021"
+   ],
+   "baro": [
+    "Bypass Baterai 16-01-2026"
+   ],
+   "hvas": [
+    "Penggantian carbon brush tgl 25 November 2025"
+   ],
+   "arws": [
+    "Motor shyncronous rusak sejak tahun 2022"
+   ],
+   "awos3": [
+    "Penggantian sensor ORG runway 27 pada tgl 27 Agustus 2024",
+    "Penggantian sensor temp metgarden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS, Penggantian sensor temp rwy 27 tgl 03 Februari 2025, Penggantian sensor temp rwy 09 tgl 26 Januari 2026, Kalibrasi tgl 26-01-2026",
+    "PM Terakhir tgl 2 desember 2024",
+    "Pemasangan 1 buah mars fan di Met Garden tgl 14 November 2023",
+    "Penggantian motor blower rwy 27 tgl 15 November 2023",
+    "Pemasangan access point Met Garden, rwy 09, dan rwy 27 tgl 17 Nov 2023",
+    "Penggantian Sensor Optical Rain Gauge tgl 27 Agustus 2024",
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "Penggantian Sensor ALS 30 November 2025",
+    "Penggantian Ceilometer dan Blower rwy 09 tgl 30 Mei 2026"
+   ],
+   "obs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "hell": [
+    "Kalibrasi tgl 26-01-2026. Penggantian PH Hillman tgl 15 Maret 2024"
+   ],
+   "theo": [
+    "Penggantian tanggal 19 Mei 2023. Kalibrasi tgl 26-01-2026"
+   ],
+   "cs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awsd": [
+    "Kalibrasi tgl 26-01-2026, Penggantian water level 01-09-2026, Photocell 30-06-2025"
+   ],
+   "radar": [
+    "Pencucian radome tgl 15 April 2026",
+    "CM radar tgl 12 Sep 2024, Ganti PC server A9257 (host)",
+    "CM radar tgl 19 Okt 2024, ganti fan blower cabinet 3 unit, pemasangan ATS/AMF ruang genset",
+    "CM radar tgl 11 Juni 2025, Pemasangan Arrester, Penggantian Accu genset radar",
+    "CM radar tgl 15 Juli 2025, Penggantian UPS eksternal 10KVA, fan MRP dan 2 unit fan kabinet",
+    "CM radar tgl 18-21 Mei 2026"
+   ],
+   "nwp": [
+    "CM synergie 7-8 Desember 2021"
+   ],
+   "cmss": [
+    "Com Lenovo telah dilakukan penggantian sejak th. 2020"
+   ],
+   "aftn": [
+    "Status ON sejak 26 Oktober 2022"
+   ],
+   "dbdr": [
+    "Status On Sejak tgl 03 Maret 2021, Penggantian Display tgl 25 Februari 2024"
+   ],
+   "dplb": [
+    "Status On kembali sejak 24 Agustus 2022 (sudah dilakukan penggantian UPS)"
+   ],
+   "gsr": [
+    "Penggantian filter udara, solar dan filter oli pada 19 september 2024"
+   ],
+   "gss": [
+    "Penggantian aki tgl 11 Juni 2025",
+    "Perbaikan radiator genset tgl 15 November 2023",
+    "Penggantian filter solar dan filter oli tgl 15 November 2023"
+   ],
+   "inast": [],
+   "inla": [
+    "Upgrade bandwidth dari 8 Mbps ke 15 Mbps tgl 11-04-2023"
+   ],
+   "inih": [],
+   "inic": [],
+   "apar": [
+    "Diisi tgl 28-10-2025, expired tgl 28-10-2026"
+   ]
+  },
+  "2026-11": {
+   "tbk": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tbb": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmax": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "tmin": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awss": [
+    "PM terakhir tgl 28-10-2024, Kalibrasi tgl 26-01-2026"
+   ],
+   "barohg": [],
+   "bgraph": [
+    "Timer Analog tidak berputar sejak 29 November 2021"
+   ],
+   "baro": [
+    "Bypass Baterai 16-01-2026"
+   ],
+   "hvas": [
+    "Penggantian carbon brush tgl 25 November 2025",
+    "Penggantian carbon brush tgl 16 November 2026"
+   ],
+   "arws": [
+    "Motor shyncronous rusak sejak tahun 2022"
+   ],
+   "awos3": [
+    "Penggantian sensor ORG runway 27 pada tgl 27 Agustus 2024",
+    "Penggantian sensor temp metgarden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS, Penggantian sensor temp rwy 27 tgl 03 Februari 2025, Penggantian sensor temp rwy 09 tgl 26 Januari 2026, Kalibrasi tgl 26-01-2026",
+    "PM Terakhir tgl 2 desember 2024",
+    "Pemasangan 1 buah mars fan di Met Garden tgl 14 November 2023",
+    "Penggantian motor blower rwy 27 tgl 15 November 2023",
+    "Pemasangan access point Met Garden, rwy 09, dan rwy 27 tgl 17 Nov 2023",
+    "Penggantian Sensor Optical Rain Gauge tgl 27 Agustus 2024",
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "Penggantian Sensor ALS 30 November 2025",
+    "Penggantian Ceilometer dan Blower rwy 09 tgl 30 Mei 2026",
+    "Penggantian 1 buah mars fan di Runway 09 tgl 10 November 2026"
+   ],
+   "obs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "hell": [
+    "Kalibrasi tgl 26-01-2026. Penggantian PH Hillman tgl 15 Maret 2024"
+   ],
+   "theo": [
+    "Penggantian tanggal 19 Mei 2023. Kalibrasi tgl 26-01-2026"
+   ],
+   "cs": [
+    "Kalibrasi tgl 26-01-2026"
+   ],
+   "awsd": [
+    "Kalibrasi tgl 26-01-2026, Penggantian water level 01-09-2026, Photocell 30-06-2025"
+   ],
+   "radar": [
+    "Pencucian radome tgl 15 April 2026",
+    "CM radar tgl 12 Sep 2024, Ganti PC server A9257 (host)",
+    "CM radar tgl 19 Okt 2024, ganti fan blower cabinet 3 unit, pemasangan ATS/AMF ruang genset",
+    "CM radar tgl 11 Juni 2025, Pemasangan Arrester, Penggantian Accu genset radar",
+    "CM radar tgl 15 Juli 2025, Penggantian UPS eksternal 10KVA, fan MRP dan 2 unit fan kabinet",
+    "CM radar tgl 18-21 Mei 2026"
+   ],
+   "nwp": [
+    "CM synergie 7-8 Desember 2021"
+   ],
+   "cmss": [
+    "Com Lenovo telah dilakukan penggantian sejak th. 2020"
+   ],
+   "aftn": [
+    "Status ON sejak 26 Oktober 2022"
+   ],
+   "dbdr": [
+    "Status On Sejak tgl 03 Maret 2021, Penggantian Display tgl 25 Februari 2024"
+   ],
+   "dplb": [
+    "Status On kembali sejak 24 Agustus 2022 (sudah dilakukan penggantian UPS)"
+   ],
+   "gsr": [
+    "Penggantian filter udara, solar dan filter oli pada 19 september 2024"
+   ],
+   "gss": [
+    "Penggantian aki tgl 11 Juni 2025",
+    "Perbaikan radiator genset tgl 15 November 2023",
+    "Penggantian filter solar dan filter oli tgl 15 November 2023"
+   ],
+   "inast": [],
+   "inla": [
+    "Upgrade bandwidth dari 8 Mbps ke 15 Mbps tgl 11-04-2023"
+   ],
+   "inih": [],
+   "inic": [],
+   "inmr": [],
+   "apar": [
+    "Diisi tgl 28-10-2025, expired tgl 28-10-2026"
+   ]
+  }
+ },
+ "awos": {
+  "2026-01": {
+   "catatan": [
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "PM Terakhir tgl 2 Desember 2024",
+    "Penggantian 1 set sensor ORG rwy27 tgl 27 Agustus 2024",
+    "Penggantian sensor temp met garden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh rekanan TWS",
+    "Penggantian sensor temp rwy 09 tgl 26 Januari 2026",
+    "Penggantian sensor temp rwy 27 tgl 03 Februari 2025",
+    "Kalibrasi terakhir tgl 26 – 31 Januari 2026 (berdasarkan SPT kalibrasi)"
+   ],
+   "ket": {
+    "mg": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Penggantian sensor temp tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS",
+     "",
+     "",
+     "Dua unit mini PC remote bermasalah pada softwarenya",
+     "",
+     "1 set Pc client rusak, Des 2024",
+     ""
+    ],
+    "r09": [
+     "",
+     "",
+     "Penggantian Motor Blower tgl 2 Desember 2024",
+     "Penggantian ALS tgl 30 November 2025",
+     "",
+     "",
+     "Penggantian Sensor Temp tgl 26 Januari 2026",
+     "",
+     ""
+    ],
+    "r27": [
+     "",
+     "",
+     "Penggantian Motor Blower tgl 15 November 2023",
+     "Penggantian Sensor Detector tgl 2 Desember 2024",
+     "Penggantian sensor tgl 27 Agustus 2024",
+     "",
+     "Penggantian Sensor Temp tgl 03 Februari 2025",
+     "",
+     ""
+    ]
+   }
+  },
+  "2026-02": {
+   "catatan": [
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "PM Terakhir tgl 2 Desember 2024",
+    "Penggantian 1 set sensor ORG rwy27 tgl 27 Agustus 2024",
+    "Penggantian sensor temp met garden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh rekanan TWS",
+    "Penggantian sensor temp rwy 09 tgl 26 Januari 2026",
+    "Penggantian sensor temp rwy 27 tgl 03 Februari 2025",
+    "Kalibrasi terakhir tgl 26 – 31 Januari 2026 (berdasarkan SPT kalibrasi)"
+   ],
+   "ket": {
+    "mg": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Penggantian sensor temp tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS",
+     "",
+     "",
+     "Dua unit mini PC remote bermasalah pada softwarenya",
+     "",
+     "1 set Pc client rusak, Des 2024",
+     ""
+    ],
+    "r09": [
+     "",
+     "",
+     "Penggantian Motor Blower tgl 2 Desember 2024",
+     "Penggantian ALS tgl 30 November 2025",
+     "",
+     "",
+     "Penggantian Sensor Temp tgl 26 Januari 2026",
+     "",
+     ""
+    ],
+    "r27": [
+     "",
+     "",
+     "Penggantian Motor Blower tgl 15 November 2023",
+     "Penggantian Sensor Detector tgl 2 Desember 2024",
+     "Penggantian sensor tgl 27 Agustus 2024",
+     "",
+     "Penggantian Sensor Temp tgl 03 Februari 2025",
+     "",
+     ""
+    ]
+   }
+  },
+  "2026-03": {
+   "catatan": [
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "PM Terakhir tgl 2 Desember 2024",
+    "Penggantian 1 set sensor ORG rwy27 tgl 27 Agustus 2024",
+    "Penggantian sensor temp met garden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh rekanan TWS",
+    "Penggantian sensor temp rwy 09 tgl 26 Januari 2026",
+    "Penggantian sensor temp rwy 27 tgl 03 Februari 2025",
+    "Kalibrasi terakhir tgl 26 – 31 Januari 2026 (berdasarkan SPT kalibrasi)"
+   ],
+   "ket": {
+    "mg": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Penggantian sensor temp tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS",
+     "",
+     "",
+     "Dua unit mini PC remote bermasalah pada softwarenya",
+     "",
+     "1 set Pc client rusak, Des 2024",
+     ""
+    ],
+    "r09": [
+     "",
+     "",
+     "Penggantian Motor Blower tgl 2 Desember 2024",
+     "Penggantian ALS tgl 30 November 2025",
+     "",
+     "",
+     "Penggantian Sensor Temp tgl 26 Januari 2026",
+     "",
+     ""
+    ],
+    "r27": [
+     "",
+     "",
+     "Penggantian Motor Blower tgl 15 November 2023",
+     "Penggantian Sensor Detector tgl 2 Desember 2024",
+     "Penggantian sensor tgl 27 Agustus 2024",
+     "",
+     "Penggantian Sensor Temp tgl 03 Februari 2025",
+     "",
+     ""
+    ]
+   }
+  },
+  "2026-04": {
+   "catatan": [
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "PM Terakhir tgl 2 Desember 2024",
+    "Penggantian 1 set sensor ORG rwy27 tgl 27 Agustus 2024",
+    "Penggantian sensor temp met garden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh rekanan TWS",
+    "Penggantian sensor temp rwy 09 tgl 26 Januari 2026",
+    "Penggantian sensor temp rwy 27 tgl 03 Februari 2025",
+    "Kalibrasi terakhir tgl 26 – 31 Januari 2026 (berdasarkan SPT kalibrasi)"
+   ],
+   "ket": {
+    "mg": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Penggantian sensor temp tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS",
+     "",
+     "",
+     "Dua unit mini PC remote bermasalah pada softwarenya",
+     "",
+     "1 set Pc client rusak, Des 2024",
+     ""
+    ],
+    "r09": [
+     "",
+     "",
+     "Penggantian Motor Blower tgl 2 Desember 2024",
+     "Penggantian ALS tgl 30 November 2025",
+     "",
+     "",
+     "Penggantian Sensor Temp tgl 26 Januari 2026",
+     "",
+     ""
+    ],
+    "r27": [
+     "",
+     "",
+     "Penggantian Motor Blower tgl 15 November 2023",
+     "Penggantian Sensor Detector tgl 2 Desember 2024",
+     "Penggantian sensor tgl 27 Agustus 2024",
+     "",
+     "Penggantian Sensor Temp tgl 03 Februari 2025",
+     "",
+     ""
+    ]
+   }
+  },
+  "2026-05": {
+   "catatan": [
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "PM Terakhir tgl 2 Desember 2024",
+    "Penggantian 1 set sensor ORG rwy27 tgl 27 Agustus 2024",
+    "Penggantian sensor temp met garden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh rekanan TWS",
+    "Penggantian sensor temp rwy 09 tgl 26 Januari 2026",
+    "Penggantian sensor temp rwy 27 tgl 03 Februari 2025",
+    "Kalibrasi terakhir tgl 26 – 31 Januari 2026 (berdasarkan SPT kalibrasi)",
+    "Penggantian Ceilo dan Blower rwy 09 tgl 30 Mei 2026"
+   ],
+   "ket": {
+    "mg": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Penggantian sensor temp tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS",
+     "",
+     "",
+     "Dua unit mini PC remote bermasalah pada softwarenya",
+     "",
+     "1 set Pc client rusak, Des 2024",
+     ""
+    ],
+    "r09": [
+     "",
+     "",
+     "Penggantian Ceilo dan Blower tgl 30 Mei 2026",
+     "Penggantian ALS tgl 30 November 2025",
+     "",
+     "",
+     "Penggantian Sensor Temp tgl 26 Januari 2026",
+     "",
+     ""
+    ],
+    "r27": [
+     "",
+     "",
+     "Penggantian Motor Blower tgl 15 November 2023",
+     "Penggantian Sensor Detector tgl 2 Desember 2024",
+     "Penggantian sensor tgl 27 Agustus 2024",
+     "",
+     "Penggantian Sensor Temp tgl 03 Februari 2025",
+     "",
+     ""
+    ]
+   }
+  },
+  "2026-06": {
+   "catatan": [
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "PM Terakhir tgl 2 Desember 2024",
+    "Penggantian 1 set sensor ORG rwy27 tgl 27 Agustus 2024",
+    "Penggantian sensor temp met garden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh rekanan TWS",
+    "Penggantian sensor temp rwy 09 tgl 26 Januari 2026",
+    "Penggantian sensor temp rwy 27 tgl 03 Februari 2025",
+    "Kalibrasi terakhir tgl 26 – 31 Januari 2026 (berdasarkan SPT kalibrasi)",
+    "Penggantian Ceilo dan Blower rwy 09 tgl 30 Mei 2026"
+   ],
+   "ket": {
+    "mg": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Penggantian sensor temp tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS",
+     "",
+     "",
+     "Dua unit mini PC remote bermasalah pada softwarenya",
+     "",
+     "1 set Pc client rusak, Des 2024",
+     ""
+    ],
+    "r09": [
+     "",
+     "",
+     "Penggantian Ceilo dan Blower tgl 30 Mei 2026",
+     "Penggantian ALS tgl 30 November 2025",
+     "",
+     "",
+     "Penggantian Sensor Temp tgl 26 Januari 2026",
+     "",
+     ""
+    ],
+    "r27": [
+     "",
+     "",
+     "Penggantian Motor Blower tgl 15 November 2023",
+     "Penggantian Sensor Detector tgl 2 Desember 2024",
+     "Penggantian sensor tgl 27 Agustus 2024",
+     "",
+     "Penggantian Sensor Temp tgl 03 Februari 2025",
+     "",
+     ""
+    ]
+   }
+  },
+  "2026-07": {
+   "catatan": [
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "PM Terakhir tgl 2 Desember 2024",
+    "Penggantian 1 set sensor ORG rwy27 tgl 27 Agustus 2024",
+    "Penggantian sensor temp met garden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh rekanan TWS",
+    "Penggantian sensor temp rwy 09 tgl 26 Januari 2026",
+    "Penggantian sensor temp rwy 27 tgl 03 Februari 2025",
+    "Kalibrasi terakhir tgl 26 – 31 Januari 2026 (berdasarkan SPT kalibrasi)",
+    "Penggantian Ceilo dan Blower rwy 09 tgl 30 Mei 2026"
+   ],
+   "ket": {
+    "mg": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Penggantian sensor temp tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS",
+     "",
+     "",
+     "Dua unit mini PC remote bermasalah pada softwarenya",
+     "",
+     "1 set Pc client rusak, Des 2024",
+     ""
+    ],
+    "r09": [
+     "",
+     "",
+     "Penggantian Ceilo dan Blower tgl 30 Mei 2026",
+     "Penggantian ALS tgl 30 November 2025",
+     "",
+     "",
+     "Penggantian Sensor Temp tgl 26 Januari 2026",
+     "",
+     ""
+    ],
+    "r27": [
+     "",
+     "",
+     "Penggantian Motor Blower tgl 15 November 2023",
+     "Penggantian Sensor Detector tgl 2 Desember 2024",
+     "Penggantian sensor tgl 27 Agustus 2024",
+     "",
+     "Penggantian Sensor Temp tgl 03 Februari 2025",
+     "",
+     ""
+    ]
+   }
+  },
+  "2026-08": {
+   "catatan": [
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "PM Terakhir tgl 2 Desember 2024",
+    "Penggantian 1 set sensor ORG rwy27 tgl 27 Agustus 2024",
+    "Penggantian sensor temp met garden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh rekanan TWS",
+    "Penggantian sensor temp rwy 09 tgl 26 Januari 2026",
+    "Penggantian sensor temp rwy 27 tgl 03 Februari 2025",
+    "Kalibrasi terakhir tgl 26 – 31 Januari 2026 (berdasarkan SPT kalibrasi)",
+    "Penggantian Ceilo dan Blower rwy 09 tgl 30 Mei 2026"
+   ],
+   "ket": {
+    "mg": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Penggantian sensor temp tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS",
+     "",
+     "",
+     "Dua unit mini PC remote bermasalah pada softwarenya",
+     "",
+     "1 set Pc client rusak, Des 2024",
+     ""
+    ],
+    "r09": [
+     "",
+     "",
+     "Penggantian Ceilo dan Blower tgl 30 Mei 2026",
+     "Penggantian ALS tgl 30 November 2025",
+     "",
+     "",
+     "Penggantian Sensor Temp tgl 26 Januari 2026",
+     "",
+     ""
+    ],
+    "r27": [
+     "",
+     "",
+     "Penggantian Motor Blower tgl 15 November 2023",
+     "Penggantian Sensor Detector tgl 2 Desember 2024",
+     "Penggantian sensor tgl 27 Agustus 2024",
+     "",
+     "Penggantian Sensor Temp tgl 03 Februari 2025",
+     "",
+     ""
+    ]
+   }
+  },
+  "2026-09": {
+   "catatan": [
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "PM Terakhir tgl 2 Desember 2024",
+    "Penggantian 1 set sensor ORG rwy27 tgl 27 Agustus 2024",
+    "Penggantian sensor temp met garden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh rekanan TWS",
+    "Penggantian sensor temp rwy 09 tgl 26 Januari 2026",
+    "Penggantian sensor temp rwy 27 tgl 03 Februari 2025",
+    "Kalibrasi terakhir tgl 26 – 31 Januari 2026 (berdasarkan SPT kalibrasi)",
+    "Penggantian Ceilo dan Blower rwy 09 tgl 30 Mei 2026"
+   ],
+   "ket": {
+    "mg": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Penggantian sensor temp tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS",
+     "",
+     "",
+     "Dua unit mini PC remote bermasalah pada softwarenya",
+     "",
+     "1 set Pc client rusak, Des 2024",
+     ""
+    ],
+    "r09": [
+     "",
+     "",
+     "Penggantian Ceilo dan Blower tgl 30 Mei 2026",
+     "Penggantian ALS tgl 30 November 2025",
+     "",
+     "",
+     "Penggantian Sensor Temp tgl 26 Januari 2026",
+     "",
+     ""
+    ],
+    "r27": [
+     "",
+     "",
+     "Penggantian Motor Blower tgl 15 November 2023",
+     "Penggantian Sensor Detector tgl 2 Desember 2024",
+     "Penggantian sensor tgl 27 Agustus 2024",
+     "",
+     "Penggantian Sensor Temp tgl 03 Februari 2025",
+     "",
+     ""
+    ]
+   }
+  },
+  "2026-10": {
+   "catatan": [
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "PM Terakhir tgl 2 Desember 2024",
+    "Penggantian 1 set sensor ORG rwy27 tgl 27 Agustus 2024",
+    "Penggantian sensor temp met garden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh rekanan TWS",
+    "Penggantian sensor temp rwy 09 tgl 26 Januari 2026",
+    "Penggantian sensor temp rwy 27 tgl 03 Februari 2025",
+    "Kalibrasi terakhir tgl 26 – 31 Januari 2026 (berdasarkan SPT kalibrasi)",
+    "Penggantian Ceilo dan Blower rwy 09 tgl 30 Mei 2026"
+   ],
+   "ket": {
+    "mg": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Penggantian sensor temp tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS",
+     "",
+     "",
+     "Dua unit mini PC remote bermasalah pada softwarenya",
+     "",
+     "1 set Pc client rusak, Des 2024",
+     ""
+    ],
+    "r09": [
+     "",
+     "",
+     "Penggantian Ceilo dan Blower tgl 30 Mei 2026",
+     "Penggantian ALS tgl 30 November 2025",
+     "",
+     "",
+     "Penggantian Sensor Temp tgl 26 Januari 2026",
+     "",
+     ""
+    ],
+    "r27": [
+     "",
+     "",
+     "Penggantian Motor Blower tgl 15 November 2023",
+     "Penggantian Sensor Detector tgl 2 Desember 2024",
+     "Penggantian sensor tgl 27 Agustus 2024",
+     "",
+     "Penggantian Sensor Temp tgl 03 Februari 2025",
+     "",
+     ""
+    ]
+   }
+  },
+  "2026-11": {
+   "catatan": [
+    "Pemasangan Spread Spectrum Radio 3 unit tgl 25 Desember 2024",
+    "PM Terakhir tgl 2 Desember 2024",
+    "Penggantian 1 set sensor ORG rwy27 tgl 27 Agustus 2024",
+    "Penggantian sensor temp met garden tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh rekanan TWS",
+    "Penggantian sensor temp rwy 09 tgl 26 Januari 2026",
+    "Penggantian sensor temp rwy 27 tgl 03 Februari 2025",
+    "Kalibrasi terakhir tgl 26 – 31 Januari 2026 (berdasarkan SPT kalibrasi)",
+    "Penggantian Ceilo dan Blower rwy 09 tgl 30 Mei 2026"
+   ],
+   "ket": {
+    "mg": [
+     "",
+     "",
+     "",
+     "",
+     "",
+     "Penggantian sensor temp tgl 24 April 2024 dengan sensor (lama) yg telah di ajust oleh TWS",
+     "",
+     "",
+     "Dua unit mini PC remote bermasalah pada softwarenya",
+     "",
+     "1 set Pc client rusak, Des 2024",
+     ""
+    ],
+    "r09": [
+     "",
+     "",
+     "Penggantian Ceilo dan Blower tgl 30 Mei 2026",
+     "Penggantian ALS tgl 30 November 2025",
+     "",
+     "",
+     "Penggantian Sensor Temp tgl 26 Januari 2026",
+     "",
+     ""
+    ],
+    "r27": [
+     "",
+     "",
+     "Penggantian Motor Blower tgl 15 November 2023",
+     "Penggantian Sensor Detector tgl 2 Desember 2024",
+     "Penggantian sensor tgl 27 Agustus 2024",
+     "",
+     "Penggantian Sensor Temp tgl 03 Februari 2025",
+     "",
+     ""
+    ]
+   }
+  }
+ }
+}

@@ -12,7 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="Monitoring">
 <title>Operasional Peralatan Stamet Djalaluddin</title>
 <link id="fonts" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
-<link rel="stylesheet" href="css/style.css"></head><body>
+<link rel="stylesheet" href="css/style.css?v=20261202d"></head><body>
 <div id="root">
 <header class="band hdr">
 <svg class="motif" aria-hidden="true"><defs><pattern id="kw" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M18 3 33 18 18 33 3 18Z" fill="none" stroke="#fff" stroke-width="1.4"/><path d="M18 11 25 18 18 25 11 18Z" fill="#fff"/><circle cx="0" cy="0" r="2.2" fill="#fff"/><circle cx="36" cy="0" r="2.2" fill="#fff"/><circle cx="0" cy="36" r="2.2" fill="#fff"/><circle cx="36" cy="36" r="2.2" fill="#fff"/></pattern></defs><rect width="100%" height="100%" fill="url(#kw)"/></svg>
@@ -27,6 +27,7 @@
 <div class="hero"><div class="ring"><svg id="ringsvg" viewBox="0 0 120 120"></svg><div class="c"><b id="pct">–</b><span>normal</span></div></div>
 <div class="hmain"><h2 id="headline">Memuat status peralatan…</h2><p class="note-s" id="hsub"></p><div class="kpis" id="kpis"></div></div>
 <div class="hside" id="grps"></div><div class="hduty" id="duty"></div></div>
+<div id="attn"></div>
 <div class="tools" id="filters"></div>
 <div id="board"></div>
 </section>
@@ -34,7 +35,7 @@
 <h3>Statistik Kinerja Alat <small id="statsub"></small></h3>
 <section class="stat">
 <div class="stbar"><div class="mnav"><button type="button" class="navb" data-sm="-1" aria-label="Bulan sebelumnya">‹</button><select id="statm" aria-label="Pilih bulan laporan"></select><button type="button" class="navb" data-sm="1" id="smnext" aria-label="Bulan berikutnya">›</button></div>
-<details class="menu"><summary class="btn blue">Unduh / Salin Laporan</summary><div class="mpop"><button class="mi" id="dlrep" type="button"><b>Unduh Laporan (.txt)</b><span>Ringkasan bulanan siap cetak</span></button><button class="mi" id="dlstat" type="button"><b>Unduh Tabel (.csv)</b><span>Dibuka di Excel</span></button><button class="mi" id="copyrep" type="button"><b>Salin Laporan</b><span>Tempel ke WhatsApp atau Word</span></button><button class="mi" id="copystat" type="button"><b>Salin Tabel</b><span>Tempel ke Excel atau Sheets</span></button></div></details></div>
+<details class="menu"><summary class="btn blue">Unduh / Salin Laporan</summary><div class="mpop"><button class="mi" id="rep2" type="button"><b>Laporan Bulanan</b><span>Excel peralatan / Word AWOS Kat III · tanpa foto</span></button><button class="mi" id="dlrep" type="button"><b>Unduh Laporan (.txt)</b><span>Ringkasan bulanan siap cetak</span></button><button class="mi" id="dlstat" type="button"><b>Unduh Tabel (.csv)</b><span>Dibuka di Excel</span></button><button class="mi" id="copyrep" type="button"><b>Salin Laporan</b><span>Tempel ke WhatsApp atau Word</span></button><button class="mi" id="copystat" type="button"><b>Salin Tabel</b><span>Tempel ke Excel atau Sheets</span></button></div></details></div>
 <div class="shero"><div class="sring"><svg id="statring" viewBox="0 0 120 120"></svg><div class="c"><b id="statpct">–</b><span>Ketersediaan</span></div></div>
 <div class="shead"><h4 id="stath">—</h4><p class="note-s" id="stathint" style="margin:0"></p><div class="stiles" id="stattiles"></div></div></div>
 <div id="statattn"></div>
@@ -53,8 +54,8 @@
 </section>
 <section class="panel" id="p-log" hidden>
 <h3>Log Kejadian &amp; Pemeliharaan <small id="logcount"></small></h3>
-<div class="logwrap"><aside class="cal" aria-label="Kalender"><div class="now"><b id="calclk">--:--:--</b><span id="caldte">—</span></div><div id="calbody"></div></aside>
-<div class="logbox"><div class="tools" style="margin-top:0"><select id="logf" style="max-width:220px" aria-label="Filter alat"></select><select id="jenf" style="max-width:240px" aria-label="Filter jenis kegiatan"></select><button class="btn blue op" id="addlog" type="button">+ Catat Kejadian</button><button class="btn blue op" id="exp" type="button">Unduh Data Log (PDF / Excel / CSV)</button><button class="btn op" id="copycsv" type="button">Salin CSV</button></div><div id="dayf"></div><div id="logt"></div></div></div>
+<div class="logwrap"><aside class="cal" aria-label="Kalender"><details id="caldet" open><summary>Kalender <small>pilih tanggal untuk menyaring log</small></summary><div id="calbody"></div></details></aside>
+<div class="logbox"><div class="tools" style="margin-top:0"><select id="logf" style="max-width:220px" aria-label="Filter alat"></select><select id="jenf" style="max-width:240px" aria-label="Filter jenis kegiatan"></select><button class="btn blue op" id="addlog" type="button">+ Catat</button><details class="menu dlmenu"><summary class="btn blue">Unduh</summary><div class="mpop"><p class="mh">Laporan Monitoring</p><button class="mi" id="exp" type="button"><b>Laporan Monitoring (Log)</b><span>Format dashboard · PDF / Excel / CSV · bisa dengan foto</span></button><button class="mi" id="copycsv" type="button"><b>Salin Log (CSV)</b><span>Tempel langsung ke Excel / Sheets</span></button><p class="mh">Laporan Bulanan</p><button class="mi" id="rep" type="button"><b>Laporan Bulanan</b><span>Excel peralatan / Word AWOS Kat III · tanpa foto</span></button></div></details></div><div id="dayf"></div><div id="logt"></div></div></div>
 <details class="op"><summary>Cadangan Data (Ekspor / Impor JSON)</summary><p class="note-s">Salin JSON untuk dipindahkan ke server kantor atau browser lain. Untuk memulihkan, tempel JSON lalu tekan Impor (khusus Admin).</p><textarea id="jsonbox" rows="6" aria-label="Data JSON"></textarea><div class="row" style="margin-top:8px"><button class="btn" id="copyjson" type="button">Salin JSON</button><button class="btn blue adm" id="impjson" type="button">Impor</button></div></details>
 </section>
 </div></main>
@@ -64,5 +65,5 @@
 <dialog id="lb" class="lb"><img id="lbimg" alt="Foto kondisi alat"><div class="row"><span class="note-s" id="lbcap"></span><button class="btn" type="button" id="lbx">Tutup</button></div></dialog>
 <div class="toast" id="toast"></div>
 </div>
-<script src="js/app.js"></script>
+<script src="js/app.js?v=20261202d"></script>
 </body></html>
